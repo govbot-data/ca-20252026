@@ -291,7 +291,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 5707.).",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -315,7 +315,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 76. Noes 2.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 76. Noes 2. Page 6461.).",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -338,6 +338,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-01T12:35:04Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:31Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State - Chapter 885, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:31Z"
       }
     }
   ],
@@ -452,6 +476,17 @@
       ],
       "date": "2026-08-27",
       "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1645&version=20250AB164596CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
+      "classification": ""
     }
   ],
   "documents": [
@@ -564,7 +599,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-01T12:35:04Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-09-01T13:05:48.458110Z"
   }
 }

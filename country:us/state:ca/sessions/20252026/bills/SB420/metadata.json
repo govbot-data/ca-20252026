@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Automated decision systems."
+      "title": "Individual rights."
     },
     {
       "note": "",
-      "title": "Individual rights."
+      "title": "Automated decision systems."
     }
   ],
   "other_identifiers": [
@@ -459,7 +459,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 62. Noes 10. Page 6524.) Ordered to the Senate.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -501,7 +501,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on REV. & TAX. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on REV. & TAX.",
+      "description": "From committee: Be re-referred to Com. on REV. & TAX. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5823.) Re-referred to Com. on REV. & TAX.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -510,9 +510,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on REV. & TAX. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on REV. & TAX.",
+          "name": "Revenue and Taxation",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Revenue and Taxation\"}"
         }
       ],
       "_processing": {
@@ -520,19 +520,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 4. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 4. Noes 0. Page 6046.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Revenue and Taxation",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Revenue and Taxation\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-28T19:30:39Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 32. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 32. Noes 0. Page 6069.) Ordered to engrossing and enrolling.",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -555,6 +561,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-05T11:18:52Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-29",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:30Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 750, Statutes of 2026.",
+      "date": "2026-09-29",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:30Z"
       }
     }
   ],
@@ -726,6 +756,17 @@
       ],
       "date": "2026-08-31",
       "classification": ""
+    },
+    {
+      "note": "09/29/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB420&version=20250SB42093CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-29",
+      "classification": ""
     }
   ],
   "documents": [
@@ -880,7 +921,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-05T11:18:52Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-05T11:28:23.546752Z"
   }
 }

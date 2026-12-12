@@ -410,7 +410,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 29. Noes 9.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 29. Noes 9. Page 5914.) Ordered to engrossing and enrolling.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -652,6 +652,17 @@
       ],
       "date": "2026-09-16",
       "classification": "analysis"
+    },
+    {
+      "note": "10/02/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB608&analysisId=406275&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-02",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -675,7 +686,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-28T14:56:18Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-09-28T15:04:28.906336Z"
   }
 }

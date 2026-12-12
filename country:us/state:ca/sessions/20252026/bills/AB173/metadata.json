@@ -237,7 +237,7 @@
       }
     },
     {
-      "description": "Assembly Rule 63 suspended.",
+      "description": "Assembly Rule 63 suspended. (Page 7016.)",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -247,7 +247,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 65. Noes 3.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 65. Noes 3. Page 7019.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -351,6 +351,17 @@
         }
       ],
       "date": "2026-09-01",
+      "classification": ""
+    },
+    {
+      "note": "09/18/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB173&version=20250AB17396CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-18",
       "classification": ""
     }
   ],

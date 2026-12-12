@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Workforce development: California Workforce Development Board."
+      "title": "Workforce development: High road training partnerships."
     },
     {
       "note": "",
-      "title": "Workforce development: High road training partnerships."
+      "title": "Workforce development: California Workforce Development Board."
     }
   ],
   "other_identifiers": [
@@ -214,7 +214,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 67. Noes 8.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 67. Noes 8. Page 5336.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -344,7 +344,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 28. Noes 9.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 28. Noes 10. Page 5561.).",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -618,7 +618,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-29T14:46:34.800453Z"
   }
 }

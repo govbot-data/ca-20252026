@@ -19,11 +19,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "State government: local costs."
+      "title": "False claims: taxation."
     },
     {
       "note": "",
-      "title": "False claims: taxation."
+      "title": "State government: local costs."
     }
   ],
   "other_identifiers": [
@@ -462,16 +462,13 @@
     {
       "description": "Action rescinded whereby bill was read third time, passed, and ordered to the Senate.",
       "date": "2026-08-06",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "passage",
         "reading-1",
         "reading-3"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-08-07T08:23:47Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Ordered to third reading.",
@@ -514,7 +511,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 74. Noes 0. Page 6207.) Ordered to the Senate.",
       "date": "2026-08-17",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -538,7 +535,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 38. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 38. Noes 0. Page 5541.) Ordered to engrossing and enrolling.",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -561,6 +558,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-25T07:50:40Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:31Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 980, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:31Z"
       }
     }
   ],
@@ -673,6 +694,17 @@
         }
       ],
       "date": "2026-08-20",
+      "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB799&version=20250SB79991CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
       "classification": ""
     }
   ],
@@ -817,7 +849,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-25T07:50:40Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-08-25T08:09:09.691183Z"
   }
 }

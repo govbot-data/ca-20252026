@@ -21,11 +21,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Employment: training requirements: opioid overdose reversals."
+      "title": "Employment: employees and independent contractors."
     },
     {
       "note": "",
-      "title": "Employment: employees and independent contractors."
+      "title": "Employment: training requirements: opioid overdose reversals."
     }
   ],
   "other_identifiers": [
@@ -195,7 +195,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0. Page 5374.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -311,7 +311,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 39. Noes 0. Page 5586.).",
       "date": "2026-08-20",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -325,7 +325,7 @@
       }
     },
     {
-      "description": "Reconsideration granted. (Ayes 39. Noes 0.)",
+      "description": "Reconsideration granted. (Ayes 39. Noes 0. Page 5586.)",
       "date": "2026-08-20",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -364,7 +364,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 31. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 33. Noes 0. Page 5787.).",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -526,6 +526,17 @@
       ],
       "date": "2026-08-30",
       "classification": ""
+    },
+    {
+      "note": "09/20/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB2150&version=20250AB215093CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-20",
+      "classification": ""
     }
   ],
   "documents": [
@@ -628,7 +639,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:42Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-09-21T13:54:27.022807Z"
   }
 }

@@ -19,11 +19,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "South Coast Air Quality Management District: air quality."
+      "title": "Health facilities: affiliate clinic licensing."
     },
     {
       "note": "",
-      "title": "Health facilities: affiliate clinic licensing."
+      "title": "South Coast Air Quality Management District: air quality."
     }
   ],
   "other_identifiers": [
@@ -428,7 +428,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on HEALTH pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on HEALTH.",
+      "description": "From committee: Be re-referred to Com. on HEALTH pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5725.) Re-referred to Com. on HEALTH.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -437,9 +437,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on HEALTH pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on HEALTH.",
+          "name": "Health",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Health\"}"
         }
       ],
       "_processing": {
@@ -447,19 +447,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 9. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 9. Noes 0. Page 6046.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Health",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Health\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-28T19:30:39Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0. Page 6068.) Ordered to engrossing and enrolling.",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -725,7 +731,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-29T14:32:56.729102Z"
   }
 }

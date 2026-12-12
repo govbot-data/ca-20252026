@@ -353,7 +353,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 6139.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -377,7 +377,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 77. Noes 0.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 77. Noes 0. Page 6937.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -593,6 +593,17 @@
       ],
       "date": "2026-08-30",
       "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2337&analysisId=406357&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -615,7 +626,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:42Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-09-21T13:59:30.293345Z"
   }
 }

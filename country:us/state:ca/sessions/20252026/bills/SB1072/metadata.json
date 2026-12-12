@@ -497,7 +497,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 6136.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -635,6 +635,17 @@
       ],
       "date": "2026-09-01",
       "classification": ""
+    },
+    {
+      "note": "09/18/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB1072&version=20250SB107293CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-18",
+      "classification": ""
     }
   ],
   "documents": [
@@ -759,7 +770,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-19T12:04:23Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-09-19T12:08:46.058092Z"
   }
 }

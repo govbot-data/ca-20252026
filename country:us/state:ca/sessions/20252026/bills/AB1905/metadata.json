@@ -115,7 +115,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 49. Noes 16.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 49. Noes 16. Page 5438.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -216,7 +216,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 25. Noes 12.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 26. Noes 12. Page 5734.).",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -482,7 +482,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-29T14:26:54.405733Z"
   }
 }

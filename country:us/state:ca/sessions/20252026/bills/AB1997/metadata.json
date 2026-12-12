@@ -299,7 +299,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 71. Noes 3.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 71. Noes 3. Page 5369.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -428,7 +428,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 35. Noes 3.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 35. Noes 3. Page 5746.).",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -452,7 +452,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 71. Noes 4.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 71. Noes 4. Page 6508.).",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -475,6 +475,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-01T12:35:04Z"
+      }
+    },
+    {
+      "description": "Vetoed by Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:27Z"
       }
     }
   ],
@@ -667,6 +679,17 @@
       ],
       "date": "2026-08-25",
       "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1997&analysisId=406340&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -690,7 +713,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-01T12:35:04Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-01T13:17:21.165947Z"
   }
 }

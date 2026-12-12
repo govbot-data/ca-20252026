@@ -56,7 +56,7 @@
       }
     },
     {
-      "description": "Read. Adopted. (Ayes 35. Noes 0.) Ordered to the Assembly.",
+      "description": "Read. Adopted. (Ayes 36. Noes 0. Page 5244.) Ordered to the Assembly.",
       "date": "2026-08-03",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -113,7 +113,7 @@
       }
     },
     {
-      "description": "Read. Adopted. Ordered to the Senate.",
+      "description": "Read. Adopted. (Ayes 72. Noes 0. Page 6160.) Ordered to the Senate.",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

@@ -226,7 +226,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 71. Noes 0. Page 6087.) Ordered to the Senate.",
       "date": "2026-08-06",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -250,7 +250,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 38. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0. Page 5317.) Ordered to engrossing and enrolling.",
       "date": "2026-08-10",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [

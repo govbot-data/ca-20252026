@@ -70,7 +70,7 @@
       }
     },
     {
-      "description": "From committee: Be adopted and re-refer to Com. on APPR. with recommendation: To consent calendar. (Ayes 13. Noes 0.) (June 9). Re-referred to Com. on APPR.",
+      "description": "From committee: Be adopted and re-refer to Com. on APPR. with recommendation: To consent calendar. (Ayes 13. Noes 0. Page 4650.) (June 9). Re-referred to Com. on APPR.",
       "date": "2026-06-09",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -82,9 +82,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on APPR.",
+          "name": "Appropriations",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Appropriations\"}"
         }
       ],
       "_processing": {
@@ -152,7 +152,7 @@
       }
     },
     {
-      "description": "Read. Adopted. (Ayes 34. Noes 0.) Ordered to the Assembly.",
+      "description": "Read. Adopted. (Ayes 34. Noes 0. Page 4895.) Ordered to the Assembly.",
       "date": "2026-06-22",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -219,7 +219,7 @@
       }
     },
     {
-      "description": "Read. Adopted. Ordered to the Senate.",
+      "description": "Read. Adopted. (Ayes 70. Noes 0. Page 5986.) Ordered to the Senate.",
       "date": "2026-07-02",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

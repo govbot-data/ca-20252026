@@ -418,7 +418,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 48. Noes 19. Page 7007.) Ordered to the Senate.",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -442,7 +442,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 27. Noes 10.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 28. Noes 10. Page 6217.) Ordered to engrossing and enrolling.",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -465,6 +465,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-11T12:17:52Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:30Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 1028, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:30Z"
       }
     }
   ],
@@ -563,6 +587,17 @@
         }
       ],
       "date": "2026-09-08",
+      "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB1365&version=20250SB136593CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
       "classification": ""
     }
   ],
@@ -678,14 +713,14 @@
       "classification": "analysis"
     },
     {
-      "note": "08/31/26- Sen. Floor Analyses",
+      "note": "11/12/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1365&analysisId=406094&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1365&analysisId=406464&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-08-31",
+      "date": "2026-11-12",
       "classification": "analysis"
     }
   ],
@@ -710,7 +745,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T12:17:52Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-11T12:21:19.299835Z"
   }
 }

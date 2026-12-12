@@ -189,7 +189,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 53. Noes 21.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 53. Noes 21. Page 5430.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -420,7 +420,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 29. Noes 10.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 29. Noes 10. Page 6164.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -444,7 +444,7 @@
       }
     },
     {
-      "description": "Assembly Rule 63 suspended.",
+      "description": "Assembly Rule 63 suspended. (Page 7070.)",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -454,7 +454,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 52. Noes 19.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 52. Noes 19. Page 7070.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -477,6 +477,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-15T12:42:02Z"
+      }
+    },
+    {
+      "description": "Vetoed by Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:30Z"
       }
     }
   ],
@@ -825,6 +837,17 @@
       ],
       "date": "2026-08-31",
       "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1896&analysisId=406336&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -848,7 +871,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-15T12:42:02Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-15T12:50:27.977748Z"
   }
 }

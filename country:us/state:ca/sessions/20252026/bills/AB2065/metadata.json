@@ -314,7 +314,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 60. Noes 11.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 60. Noes 11. Page 7006.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -337,6 +337,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-16T12:33:46Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:30Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State - Chapter 919, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:30Z"
       }
     }
   ],
@@ -449,6 +473,17 @@
       ],
       "date": "2026-09-04",
       "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB2065&version=20250AB206594CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
+      "classification": ""
     }
   ],
   "documents": [
@@ -540,7 +575,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-16T12:33:46Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-16T12:51:28.925703Z"
   }
 }

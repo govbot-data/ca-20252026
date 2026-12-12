@@ -388,7 +388,7 @@
       }
     },
     {
-      "description": "Adopted and to Assembly. (Ayes 30. Noes 10.)",
+      "description": "Adopted and to Assembly. (Ayes 30. Noes 10. Page 5950.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -411,7 +411,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 59. Noes 19.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 59. Noes 19. Page 6888.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -738,7 +738,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T12:17:52Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-11T12:22:48.813875Z"
   }
 }

@@ -183,7 +183,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 60. Noes 16.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 60. Noes 16. Page 5452.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -298,7 +298,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 10.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 10. Page 6083.).",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -482,6 +482,17 @@
       ],
       "date": "2026-08-15",
       "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2142&analysisId=406346&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -502,7 +513,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:42Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-09-21T14:07:17.570487Z"
   }
 }

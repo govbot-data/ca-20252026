@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Childcare."
+      "title": "Early childhood education and childcare: alternative payment support program."
     },
     {
       "note": "",
-      "title": "Early childhood education and childcare: alternative payment support program."
+      "title": "Childcare."
     }
   ],
   "other_identifiers": [
@@ -269,7 +269,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0. Page 5456.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -546,7 +546,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-14T08:21:25Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-08-14T09:07:53.156401Z"
   }
 }

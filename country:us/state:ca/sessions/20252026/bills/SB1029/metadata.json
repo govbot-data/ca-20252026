@@ -317,7 +317,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 76. Noes 0. Page 6304.) Ordered to the Senate.",
       "date": "2026-08-20",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -341,7 +341,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 5687.) Ordered to engrossing and enrolling.",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -364,6 +364,28 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-29T13:09:21Z"
+      }
+    },
+    {
+      "description": "Vetoed by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:29Z"
+      }
+    },
+    {
+      "description": "In Senate. Consideration of Governor's veto pending.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:29Z"
       }
     }
   ],
@@ -528,6 +550,17 @@
       ],
       "date": "2026-08-20",
       "classification": "analysis"
+    },
+    {
+      "note": "10/02/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1029&analysisId=406269&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-02",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -550,7 +583,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-29T13:09:21Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-08-29T13:32:52.445628Z"
   }
 }

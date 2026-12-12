@@ -287,7 +287,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 62. Noes 6.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 62. Noes 6. Page 5359.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -483,7 +483,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 1.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 31. Noes 1. Page 5896.).",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -755,6 +755,17 @@
       ],
       "date": "2026-09-01",
       "classification": ""
+    },
+    {
+      "note": "09/26/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1753&version=20250AB175391CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-26",
+      "classification": ""
     }
   ],
   "documents": [
@@ -858,17 +869,6 @@
       "classification": "analysis"
     },
     {
-      "note": "08/24/26- Sen. Floor Analyses",
-      "links": [
-        {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1753&analysisId=404855&analyzingOffice=Sen.+Floor+Analyses",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "2026-08-24",
-      "classification": "analysis"
-    },
-    {
       "note": "08/27/26- ASSEMBLY FLOOR ANALYSIS",
       "links": [
         {
@@ -877,6 +877,17 @@
         }
       ],
       "date": "2026-08-27",
+      "classification": "analysis"
+    },
+    {
+      "note": "11/16/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1753&analysisId=406493&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-16",
       "classification": "analysis"
     }
   ],
@@ -901,7 +912,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-27T12:49:24Z",
+    "logs_latest_update": "2026-12-12T23:04:26Z",
     "text_extraction_latest_update": "2026-09-27T12:52:03.357658Z"
   }
 }

@@ -18,11 +18,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Suicide prevention programs."
+      "title": "State 988 advisory group."
     },
     {
       "note": "",
-      "title": "State 988 advisory group."
+      "title": "Suicide prevention programs."
     }
   ],
   "other_identifiers": [
@@ -473,7 +473,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 39. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 5765.).",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -515,7 +515,7 @@
       }
     },
     {
-      "description": "Joint Rule 62(a), file notice suspended.",
+      "description": "Joint Rule 62(a), file notice suspended. (Page 6606.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -769,7 +769,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-31T14:55:31Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-08-31T15:10:11.170249Z"
   }
 }

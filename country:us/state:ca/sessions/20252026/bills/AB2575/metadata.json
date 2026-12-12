@@ -303,7 +303,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 48. Noes 15.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 48. Noes 15. Page 5497.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -562,7 +562,7 @@
       }
     },
     {
-      "description": "Read third time. Refused passage. (Ayes 18. Noes 10.).",
+      "description": "Read third time. Refused passage. (Ayes 18. Noes 10. Page 6092.).",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -576,7 +576,7 @@
       }
     },
     {
-      "description": "Reconsideration granted. (Ayes 40. Noes 0.)",
+      "description": "Reconsideration granted. (Ayes 40. Noes 0. Page 6092.)",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -639,7 +639,7 @@
       }
     },
     {
-      "description": "Assembly Rule 63 suspended.",
+      "description": "Assembly Rule 63 suspended. (Page 7061.)",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -649,7 +649,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 51. Noes 16.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 51. Noes 16. Page 7061.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -672,6 +672,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-16T12:33:46Z"
+      }
+    },
+    {
+      "description": "Vetoed by Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
       }
     }
   ],
@@ -958,17 +970,6 @@
       "classification": "analysis"
     },
     {
-      "note": "08/30/26- Sen. Floor Analyses",
-      "links": [
-        {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2575&analysisId=405873&analyzingOffice=Sen.+Floor+Analyses",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "2026-08-30",
-      "classification": "analysis"
-    },
-    {
       "note": "08/31/26- ASSEMBLY FLOOR ANALYSIS",
       "links": [
         {
@@ -977,6 +978,28 @@
         }
       ],
       "date": "2026-08-31",
+      "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2575&analysisId=406374&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
+    },
+    {
+      "note": "10/16/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2575&analysisId=406397&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-16",
       "classification": "analysis"
     }
   ],
@@ -1000,7 +1023,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-16T12:33:46Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-09-16T12:41:47.329361Z"
   }
 }

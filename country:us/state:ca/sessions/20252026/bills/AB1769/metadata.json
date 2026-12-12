@@ -176,7 +176,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0. Page 5361.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -336,7 +336,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 6006.).",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -530,6 +530,17 @@
       ],
       "date": "2026-09-02",
       "classification": ""
+    },
+    {
+      "note": "09/25/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1769&version=20250AB176993CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-25",
+      "classification": ""
     }
   ],
   "documents": [
@@ -642,7 +653,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-27T12:49:24Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-27T12:54:24.493427Z"
   }
 }

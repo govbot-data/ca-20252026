@@ -24,7 +24,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Noncertificated public school employees: private school employees: egregious misconduct: statewide data system: Commission on Teacher Credentialing: adverse actions."
+      "title": "Noncertificated employees: disciplinary hearings: egregious misconduct."
     },
     {
       "note": "",
@@ -32,7 +32,7 @@
     },
     {
       "note": "",
-      "title": "Noncertificated employees: disciplinary hearings: egregious misconduct."
+      "title": "Noncertificated public school employees: private school employees: egregious misconduct: statewide data system: Commission on Teacher Credentialing: adverse actions."
     }
   ],
   "other_identifiers": [
@@ -476,7 +476,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 30. Noes 3.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 30. Noes 3. Page 6125.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -782,7 +782,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-29T14:15:16.368039Z"
   }
 }

@@ -21,6 +21,10 @@
   "other_titles": [
     {
       "note": "",
+      "title": "Electricity: utility infrastructure undergrounding: financing."
+    },
+    {
+      "note": "",
       "title": "Electricity: climate credits."
     },
     {
@@ -30,10 +34,6 @@
     {
       "note": "",
       "title": "Electricity: transmission projects: review and approval."
-    },
-    {
-      "note": "",
-      "title": "Electricity: utility infrastructure undergrounding: financing."
     }
   ],
   "other_identifiers": [
@@ -268,7 +268,7 @@
       }
     },
     {
-      "description": "Read third time and amended. Ordered to third reading.",
+      "description": "Read third time and amended. Ordered to third reading. (Page 1803.)",
       "date": "2025-05-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -520,7 +520,7 @@
       }
     },
     {
-      "description": "Joint Rule 62(a) suspended. (Ayes 26. Noes 7.)",
+      "description": "Joint Rule 62(a) suspended. (Ayes 27. Noes 7. Page 4897.)",
       "date": "2026-06-22",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -751,7 +751,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:36Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-07-21T19:14:02.171554Z"
   }
 }

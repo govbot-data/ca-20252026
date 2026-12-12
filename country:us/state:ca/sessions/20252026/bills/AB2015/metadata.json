@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Navigation programs: slow streets."
+      "title": "Speed laws."
     },
     {
       "note": "",
-      "title": "Speed laws."
+      "title": "Navigation programs: slow streets."
     }
   ],
   "other_identifiers": [
@@ -364,7 +364,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 10.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 10. Page 6001.).",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -415,26 +415,26 @@
     },
     {
       "description": "Approved by the Governor.",
-      "date": "2026-09-15",
+      "date": "2026-09-14",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [
         "executive-signature"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-16T12:33:46Z"
+        "log_file_created": "2026-12-12T23:04:30Z"
       }
     },
     {
       "description": "Chaptered by Secretary of State - Chapter 207, Statutes of 2026.",
-      "date": "2026-09-15",
+      "date": "2026-09-14",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [
         "became-law"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-16T12:33:46Z"
+        "log_file_created": "2026-12-12T23:04:30Z"
       }
     }
   ],
@@ -638,7 +638,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-16T12:33:46Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-16T12:49:04.030197Z"
   }
 }

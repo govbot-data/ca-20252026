@@ -21,7 +21,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Surplus residential property: condition-adjusted fair market value: City of South Pasadena."
+      "title": "Surplus residential property: City of South Pasadena."
     },
     {
       "note": "",
@@ -29,7 +29,7 @@
     },
     {
       "note": "",
-      "title": "Surplus residential property: City of South Pasadena."
+      "title": "Surplus residential property: condition-adjusted fair market value: City of South Pasadena."
     }
   ],
   "other_identifiers": [
@@ -204,7 +204,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 79. Noes 0.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 79. Noes 0. Page 5459.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -412,7 +412,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Assembly.",
+      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Assembly. (Ayes 40. Noes 6. Page 6139.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -437,7 +437,7 @@
       }
     },
     {
-      "description": "Urgency clause adopted. Senate amendments concurred in. To Engrossing and Enrolling.",
+      "description": "Urgency clause adopted. Senate amendments concurred in. To Engrossing and Enrolling. (Page 6936.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -461,6 +461,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-11T12:17:52Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:31Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State - Chapter 937, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:31Z"
       }
     }
   ],
@@ -570,6 +594,17 @@
         }
       ],
       "date": "2026-09-03",
+      "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB2329&version=20250AB232992CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
       "classification": ""
     }
   ],
@@ -696,7 +731,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T12:17:52Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-09-11T12:25:07.385318Z"
   }
 }

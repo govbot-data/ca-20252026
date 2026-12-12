@@ -49,7 +49,7 @@
       }
     },
     {
-      "description": "Read. Adopted. (Ayes 39. Noes 0.)",
+      "description": "Read. Adopted. (Ayes 39. Noes 0. Page 5319.)",
       "date": "2026-08-10",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -143,6 +143,17 @@
         }
       ],
       "date": "2026-07-02",
+      "classification": ""
+    },
+    {
+      "note": "08/12/26 - Enrolled",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SR124&version=20250SR12498ENR",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-12",
       "classification": ""
     }
   ],

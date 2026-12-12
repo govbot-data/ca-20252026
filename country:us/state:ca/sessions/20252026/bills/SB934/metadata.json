@@ -18,11 +18,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Sexual orientation change efforts: remedies."
+      "title": "Sexual orientation or gender identity change efforts: actions for recovery of damages: statute of limitations."
     },
     {
       "note": "",
-      "title": "Sexual orientation or gender identity change efforts: actions for recovery of damages: statute of limitations."
+      "title": "Sexual orientation change efforts: remedies."
     }
   ],
   "other_identifiers": [
@@ -398,7 +398,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 27. Noes 9.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 27. Noes 9. Page 5577.) Ordered to engrossing and enrolling.",
       "date": "2026-08-20",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -712,6 +712,17 @@
       ],
       "date": "2026-08-24",
       "classification": ""
+    },
+    {
+      "note": "09/26/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB934&version=20250SB93493CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-26",
+      "classification": ""
     }
   ],
   "documents": [
@@ -824,7 +835,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-27T12:49:24Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-09-27T12:52:39.438081Z"
   }
 }

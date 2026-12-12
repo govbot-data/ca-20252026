@@ -446,17 +446,6 @@
       "classification": "analysis"
     },
     {
-      "note": "05/13/26- Sen. Floor Analyses",
-      "links": [
-        {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1151&analysisId=398314&analyzingOffice=Sen.+Floor+Analyses",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "2026-05-13",
-      "classification": "analysis"
-    },
-    {
       "note": "06/12/26- Assembly Revenue and Taxation",
       "links": [
         {
@@ -487,6 +476,17 @@
         }
       ],
       "date": "2026-07-29",
+      "classification": "analysis"
+    },
+    {
+      "note": "10/23/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1151&analysisId=406420&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-23",
       "classification": "analysis"
     }
   ],

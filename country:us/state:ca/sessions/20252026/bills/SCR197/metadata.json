@@ -66,7 +66,7 @@
       }
     },
     {
-      "description": "Read. Adopted. (Ayes 39. Noes 0.) Ordered to the Assembly.",
+      "description": "Read. Adopted. (Ayes 39. Noes 0. Page 5594.) Ordered to the Assembly.",
       "date": "2026-08-20",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -90,7 +90,7 @@
       }
     },
     {
-      "description": "Referred to Com. on RLS.",
+      "description": "Re-referred to Com. on RLS.",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -98,9 +98,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on RLS.",
+          "name": "Rules",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Rules\"}"
         }
       ],
       "_processing": {
@@ -123,7 +123,7 @@
       }
     },
     {
-      "description": "Read. Adopted. Ordered to the Senate.",
+      "description": "Read. Adopted. (Ayes 79. Noes 0. Page 6550.) Ordered to the Senate.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -280,7 +280,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-04T12:14:06Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-04T12:25:42.969012Z"
   }
 }

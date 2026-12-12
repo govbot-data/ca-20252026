@@ -20,15 +20,15 @@
   "other_titles": [
     {
       "note": "",
-      "title": "California Environmental Quality Act: administrative and judicial streamlining benefits: hospital: City of Emeryville."
-    },
-    {
-      "note": "",
       "title": "Picketing at an individual residence."
     },
     {
       "note": "",
       "title": "Department of Corrections and Rehabilitation: Inspector General."
+    },
+    {
+      "note": "",
+      "title": "California Environmental Quality Act: administrative and judicial streamlining benefits: hospital: City of Emeryville."
     }
   ],
   "other_identifiers": [
@@ -543,16 +543,13 @@
     {
       "description": "Action rescinded whereby bill was read third time, passed, and ordered to the Senate.",
       "date": "2026-06-01",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "passage",
         "reading-1",
         "reading-3"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:33Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Ordered to third reading.",
@@ -655,7 +652,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate.",
+      "description": "Read third time. Urgency clause adopted. Passed. (Ayes 56. Noes 15. Page 5930.) Ordered to the Senate.",
       "date": "2026-06-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -698,7 +695,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on E. & C.A. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on E. & C.A.",
+      "description": "From committee: Be re-referred to Com. on E. & C.A. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5089.) Re-referred to Com. on E. & C.A.",
       "date": "2026-06-29",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -707,9 +704,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on E. & C.A. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on E. & C.A.",
+          "name": "Elections and Constitutional Amendments",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Elections and Constitutional Amendments\"}"
         }
       ],
       "_processing": {
@@ -727,13 +724,19 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 4. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 4. Noes 0. Page 5119.)",
       "date": "2026-06-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Elections and Constitutional Amendments",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Elections and Constitutional Amendments\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-07-21T18:55:33Z"
       }
@@ -752,7 +755,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 29. Noes 5.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 29. Noes 5. Page 5189.) Ordered to engrossing and enrolling.",
       "date": "2026-07-02",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [

@@ -19,15 +19,15 @@
   "other_titles": [
     {
       "note": "",
+      "title": "Civil procedure: pleadings."
+    },
+    {
+      "note": "",
       "title": "California AI Transparency Act: system provenance data: inspection."
     },
     {
       "note": "",
       "title": "California AI Transparency Act: civil penalty."
-    },
-    {
-      "note": "",
-      "title": "Civil procedure: pleadings."
     }
   ],
   "other_identifiers": [
@@ -300,7 +300,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 6035.).",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -324,7 +324,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 78. Noes 0.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 78. Noes 0. Page 6813.).",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -347,6 +347,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-09T12:19:15Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:29Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State - Chapter 856, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:29Z"
       }
     }
   ],
@@ -446,6 +470,17 @@
       ],
       "date": "2026-09-02",
       "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB2713&version=20250AB271393CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
+      "classification": ""
     }
   ],
   "documents": [
@@ -534,7 +569,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-09T12:19:15Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-09-09T12:35:44.738236Z"
   }
 }

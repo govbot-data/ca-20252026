@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Covered platforms: account creation: age restriction."
+      "title": "Social media: minimum age requirement."
     },
     {
       "note": "",
-      "title": "Social media: minimum age requirement."
+      "title": "Covered platforms: account creation: age restriction."
     }
   ],
   "other_identifiers": [
@@ -490,7 +490,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 78. Noes 0.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 78. Noes 0. Page 7003.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -1025,6 +1025,17 @@
         }
       ],
       "date": "2026-09-04",
+      "classification": ""
+    },
+    {
+      "note": "09/10/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1709&version=20250AB170991CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-10",
       "classification": ""
     }
   ],

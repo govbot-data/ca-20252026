@@ -286,7 +286,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 37. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 0. Page 5558.).",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -394,7 +394,7 @@
       }
     },
     {
-      "description": "Assembly Rule 63 suspended.",
+      "description": "Assembly Rule 63 suspended. (Page 6985.)",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -404,7 +404,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 79. Noes 0.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 79. Noes 0. Page 6994.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -427,6 +427,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-15T12:42:02Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:26Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State - Chapter 878, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:26Z"
       }
     }
   ],
@@ -506,6 +530,17 @@
         }
       ],
       "date": "2026-09-04",
+      "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1301&version=20250AB130194CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
       "classification": ""
     }
   ],
@@ -609,7 +644,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-15T12:42:02Z",
+    "logs_latest_update": "2026-12-12T23:04:26Z",
     "text_extraction_latest_update": "2026-09-15T12:47:03.513534Z"
   }
 }

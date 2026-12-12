@@ -315,7 +315,7 @@
       }
     },
     {
-      "description": "Joint Rules 61 and 62(a) suspended.",
+      "description": "Joint Rules 61 and 62(a) suspended. (Page 5585.)",
       "date": "2026-08-20",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -685,7 +685,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:26Z",
     "text_extraction_latest_update": "2026-09-29T14:46:21.266988Z"
   }
 }

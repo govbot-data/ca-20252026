@@ -18,11 +18,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Insurance applications: investigative consumer reports."
+      "title": "Insurance Consumer Privacy Protection Act of 2025."
     },
     {
       "note": "",
-      "title": "Insurance Consumer Privacy Protection Act of 2025."
+      "title": "Insurance applications: investigative consumer reports."
     }
   ],
   "other_identifiers": [
@@ -579,7 +579,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 30. Noes 10.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 30. Noes 10. Page 6087.) Ordered to engrossing and enrolling.",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -908,14 +908,14 @@
       "classification": "analysis"
     },
     {
-      "note": "08/27/26- Sen. Floor Analyses",
+      "note": "11/05/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB354&analysisId=405646&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB354&analysisId=406432&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-08-27",
+      "date": "2026-11-05",
       "classification": "analysis"
     }
   ],
@@ -940,7 +940,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-09-29T14:42:26.281618Z"
   }
 }

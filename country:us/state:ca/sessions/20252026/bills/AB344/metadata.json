@@ -147,7 +147,7 @@
       }
     },
     {
-      "description": "Read third time and amended. Ordered to third reading.",
+      "description": "Read third time and amended. Ordered to third reading. (Page 1525.)",
       "date": "2025-05-12",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -484,7 +484,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:33Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-07-21T20:17:27.180481Z"
   }
 }

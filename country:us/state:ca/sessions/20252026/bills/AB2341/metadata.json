@@ -199,7 +199,7 @@
       }
     },
     {
-      "description": "Read third time and amended. Ordered to third reading.",
+      "description": "Read third time and amended. Ordered to third reading. (Page 4931.)",
       "date": "2026-05-05",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -351,7 +351,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Assembly. (Ayes 39. Noes 0.).",
+      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Assembly. (Ayes 39. Noes 0. Page 5320.).",
       "date": "2026-08-10",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -376,7 +376,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 74. Noes 0.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 74. Noes 0. Page 6139.).",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -653,7 +653,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-01T12:35:04Z",
+    "logs_latest_update": "2026-12-12T23:04:26Z",
     "text_extraction_latest_update": "2026-09-01T13:20:13.694629Z"
   }
 }

@@ -217,7 +217,7 @@
       }
     },
     {
-      "description": "Adopted and to Senate. (Ayes 67. Noes 1.)",
+      "description": "Adopted and to Senate. (Ayes 67. Noes 1. Page 5085.)",
       "date": "2026-05-18",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -413,7 +413,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:31Z",
+    "logs_latest_update": "2026-12-12T23:04:26Z",
     "text_extraction_latest_update": "2026-07-22T00:08:03.992161Z"
   }
 }

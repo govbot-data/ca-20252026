@@ -151,8 +151,8 @@
       }
     },
     {
-      "description": "Read third time and amended. Ordered to third reading. (Page 4876.)",
-      "date": "2026-04-30",
+      "description": "Read third time and amended. Ordered to third reading. (Page 5141.)",
+      "date": "2026-05-18",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "amendment-passage",
@@ -161,11 +161,11 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:55:33Z"
+        "log_file_created": "2026-12-12T23:04:32Z"
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 74. Noes 1.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 74. Noes 1. Page 5289.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -290,7 +290,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 0. Page 5550.).",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -520,7 +520,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-29T14:34:44.704487Z"
   }
 }

@@ -308,7 +308,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 38. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 38. Noes 0. Page 5543.) Ordered to engrossing and enrolling.",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -545,7 +545,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-16T12:33:46Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-16T12:40:27.534357Z"
   }
 }

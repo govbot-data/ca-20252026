@@ -142,7 +142,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate. (Ayes 54. Noes 20.).",
+      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate. (Ayes 54. Noes 20. Page 5463.).",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -256,7 +256,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Assembly. (Ayes 27. Noes 8.).",
+      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Assembly. (Ayes 27. Noes 8. Page 5252.).",
       "date": "2026-08-03",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -493,7 +493,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T08:23:47Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-08-07T08:43:30.124886Z"
   }
 }

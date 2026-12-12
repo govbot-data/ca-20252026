@@ -19,11 +19,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Property insurance notice of cancellation."
+      "title": "Property insurance: notice of cancellation."
     },
     {
       "note": "",
-      "title": "Property insurance: notice of cancellation."
+      "title": "Property insurance notice of cancellation."
     }
   ],
   "other_identifiers": [
@@ -192,7 +192,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate. (Ayes 77. Noes 0.).",
+      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate. (Ayes 77. Noes 0. Page 956.).",
       "date": "2025-04-01",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -594,7 +594,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:35Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-07-22T11:13:19.360352Z"
   }
 }

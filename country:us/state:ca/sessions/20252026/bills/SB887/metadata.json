@@ -21,11 +21,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "California Environmental Quality Act: environmental leadership development projects: data centers: clean energy powerplant projects."
+      "title": "California Environmental Quality Act: environmental leadership development projects: data centers."
     },
     {
       "note": "",
-      "title": "California Environmental Quality Act: environmental leadership development projects: data centers."
+      "title": "California Environmental Quality Act: environmental leadership development projects: data centers: clean energy powerplant projects."
     }
   ],
   "other_identifiers": [
@@ -500,7 +500,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 59. Noes 11. Page 6977.) Ordered to the Senate.",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -524,7 +524,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 29. Noes 8.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 30. Noes 8. Page 6199.) Ordered to engrossing and enrolling.",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -871,14 +871,14 @@
       "classification": "analysis"
     },
     {
-      "note": "08/31/26- Sen. Floor Analyses",
+      "note": "09/22/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB887&analysisId=406065&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB887&analysisId=406231&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-08-31",
+      "date": "2026-09-22",
       "classification": "analysis"
     }
   ],
@@ -903,7 +903,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-22T12:31:51Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-22T12:36:07.623288Z"
   }
 }

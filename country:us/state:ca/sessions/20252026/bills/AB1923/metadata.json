@@ -248,7 +248,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate. (Ayes 77. Noes 0.).",
+      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate. (Ayes 77. Noes 0. Page 5492.).",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -383,7 +383,7 @@
       }
     },
     {
-      "description": "Joint Rule 62(a), file notice suspended. (Ayes 27. Noes 8.)",
+      "description": "Joint Rule 62(a), file notice suspended. (Ayes 27. Noes 8. Page 5241.)",
       "date": "2026-08-03",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -438,7 +438,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Assembly. (Ayes 27. Noes 8.).",
+      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Assembly. (Ayes 27. Noes 8. Page 5296.).",
       "date": "2026-08-06",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -764,7 +764,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-10T12:14:00Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-10T12:23:34.527658Z"
   }
 }

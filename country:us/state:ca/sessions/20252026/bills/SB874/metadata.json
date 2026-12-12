@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Voter identification."
+      "title": "Medi-Cal: behavioral health treatment workgroup."
     },
     {
       "note": "",
-      "title": "Medi-Cal: behavioral health treatment workgroup."
+      "title": "Voter identification."
     }
   ],
   "other_identifiers": [
@@ -467,7 +467,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 5686.) Ordered to engrossing and enrolling.",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -754,7 +754,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-09-29T14:17:20.742203Z"
   }
 }

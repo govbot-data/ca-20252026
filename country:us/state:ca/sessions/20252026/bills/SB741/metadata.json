@@ -19,11 +19,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Coastal resources: coastal development permit: exemption: Los Angeles-San Diego-San Luis Obispo Rail Corridor."
+      "title": "Coastal resources: coastal development permit: local emergency declaration."
     },
     {
       "note": "",
-      "title": "Coastal resources: coastal development permit: local emergency declaration."
+      "title": "Coastal resources: coastal development permit: exemption: Los Angeles-San Diego-San Luis Obispo Rail Corridor."
     }
   ],
   "other_identifiers": [
@@ -395,7 +395,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on TRANS. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on TRANS.",
+      "description": "From committee: Be re-referred to Com. on TRANS. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5823.) Re-referred to Com. on TRANS.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -404,9 +404,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on TRANS. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on TRANS.",
+          "name": "Transportation",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Transportation\"}"
         }
       ],
       "_processing": {
@@ -414,13 +414,19 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 12. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 12. Noes 0. Page 6047.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Transportation",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Transportation\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-28T19:30:39Z"
       }
@@ -436,7 +442,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 6137.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -563,6 +569,17 @@
       ],
       "date": "2026-09-01",
       "classification": ""
+    },
+    {
+      "note": "09/18/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB741&version=20250SB74194CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-18",
+      "classification": ""
     }
   ],
   "documents": [
@@ -668,7 +685,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-19T12:04:23Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-19T12:06:58.830219Z"
   }
 }

@@ -19,19 +19,19 @@
   "other_titles": [
     {
       "note": "",
-      "title": "California Environmental Quality Act: categorical exemptions: infill projects."
-    },
-    {
-      "note": "",
       "title": "University of California: California Institutes for Science and Innovation."
     },
     {
       "note": "",
-      "title": "California Science and Health Research Bond Act."
+      "title": "California Environmental Quality Act:Infrastructure Projects."
     },
     {
       "note": "",
-      "title": "California Environmental Quality Act:Infrastructure Projects."
+      "title": "California Environmental Quality Act: categorical exemptions: infill projects."
+    },
+    {
+      "note": "",
+      "title": "California Science and Health Research Bond Act."
     }
   ],
   "other_identifiers": [
@@ -580,7 +580,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 71. Noes 0. Page 6086.) Ordered to the Senate.",
       "date": "2026-08-06",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -622,7 +622,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on TRANS. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on TRANS.",
+      "description": "From committee: Be re-referred to Com. on TRANS. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5328.) Re-referred to Com. on TRANS.",
       "date": "2026-08-10",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -631,9 +631,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on TRANS. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on TRANS.",
+          "name": "Transportation",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Transportation\"}"
         }
       ],
       "_processing": {
@@ -651,19 +651,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 13. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 13. Noes 0. Page 5337.)",
       "date": "2026-08-11",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Transportation",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Transportation\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-12T08:27:47Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 5486.) Ordered to engrossing and enrolling.",
       "date": "2026-08-17",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -686,6 +692,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-22T07:45:10Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 972, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
       }
     }
   ],
@@ -853,6 +883,17 @@
       ],
       "date": "2026-08-19",
       "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB607&version=20250SB60789CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
+      "classification": ""
     }
   ],
   "documents": [
@@ -996,7 +1037,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-22T07:45:10Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-08-22T08:16:53.575882Z"
   }
 }

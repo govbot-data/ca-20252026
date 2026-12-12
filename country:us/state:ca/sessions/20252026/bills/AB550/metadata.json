@@ -20,15 +20,15 @@
   "other_titles": [
     {
       "note": "",
+      "title": "The California Endangered Species Act: take of species: renewable electrical generation facilities."
+    },
+    {
+      "note": "",
       "title": "The California Endangered Species Act: the California State Safe Harbor Agreement Program Act."
     },
     {
       "note": "",
       "title": "Fire prevention: grant programs: reporting."
-    },
-    {
-      "note": "",
-      "title": "The California Endangered Species Act: take of species: renewable electrical generation facilities."
     }
   ],
   "other_identifiers": [
@@ -364,7 +364,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 5760.).",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -515,6 +515,17 @@
       ],
       "date": "2026-08-30",
       "classification": ""
+    },
+    {
+      "note": "09/20/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB550&version=20250AB55094CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-20",
+      "classification": ""
     }
   ],
   "documents": [
@@ -600,17 +611,6 @@
       "classification": "analysis"
     },
     {
-      "note": "08/17/26- Sen. Floor Analyses",
-      "links": [
-        {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB550&analysisId=404209&analyzingOffice=Sen.+Floor+Analyses",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "2026-08-17",
-      "classification": "analysis"
-    },
-    {
       "note": "08/25/26- ASSEMBLY FLOOR ANALYSIS",
       "links": [
         {
@@ -619,6 +619,17 @@
         }
       ],
       "date": "2026-08-25",
+      "classification": "analysis"
+    },
+    {
+      "note": "11/16/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB550&analysisId=406494&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-11-16",
       "classification": "analysis"
     }
   ],
@@ -642,7 +653,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:42Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-09-21T13:51:32.151696Z"
   }
 }

@@ -19,11 +19,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Communications: broadband internet service providers: affordable home internet."
+      "title": "Public Utilities Commission: Independent Office of Audits and Investigations."
     },
     {
       "note": "",
-      "title": "Public Utilities Commission: Independent Office of Audits and Investigations."
+      "title": "Communications: broadband internet service providers: affordable home internet."
     },
     {
       "note": "",
@@ -511,7 +511,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 7.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 7. Page 5847.).",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -553,19 +553,25 @@
       }
     },
     {
-      "description": "From committee: That the Senate amendments be concurred in. (Ayes 17. Noes 0.) (August 30).",
+      "description": "From committee: That the Senate amendments be concurred in. (Ayes 17. Noes 0. Page 6986.) (August 30).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Utilities and Energy",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Utilities and Energy\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-09-01T12:35:04Z"
       }
     },
     {
-      "description": "Assembly Rule 63 suspended.",
+      "description": "Assembly Rule 63 suspended. (Page 6985.)",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -575,7 +581,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 67. Noes 8.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 67. Noes 8. Page 6986.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -857,6 +863,17 @@
       ],
       "date": "2026-09-02",
       "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB353&analysisId=406297&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -879,7 +896,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-20T12:20:22Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-09-20T12:30:40.910220Z"
   }
 }

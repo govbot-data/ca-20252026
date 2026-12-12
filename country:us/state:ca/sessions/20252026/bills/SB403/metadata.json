@@ -643,6 +643,17 @@
       ],
       "date": "2025-09-11",
       "classification": "analysis"
+    },
+    {
+      "note": "10/12/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB403&analysisId=406291&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-12",
+      "classification": "analysis"
     }
   ],
   "citations": [],

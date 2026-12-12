@@ -194,7 +194,7 @@
       }
     },
     {
-      "description": "Adopted and to Assembly. (Ayes 32. Noes 0.)",
+      "description": "Adopted and to Assembly. (Ayes 32. Noes 0. Page 5356.)",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -207,7 +207,7 @@
       }
     },
     {
-      "description": "Reconsideration granted. (Ayes 35. Noes 0.)",
+      "description": "Reconsideration granted. (Ayes 35. Noes 0. Page 5354.)",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -217,7 +217,7 @@
       }
     },
     {
-      "description": "Adopted and to Assembly. (Ayes 31. Noes 0.)",
+      "description": "Adopted and to Assembly. (Ayes 32. Noes 0. Page 5354.)",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -240,7 +240,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling.",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 71. Noes 0. Page 6201.).",
       "date": "2026-08-17",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -428,7 +428,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-26T07:58:26Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-08-26T08:52:46.105677Z"
   }
 }

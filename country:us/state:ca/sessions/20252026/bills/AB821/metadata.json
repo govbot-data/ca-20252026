@@ -634,17 +634,6 @@
       "classification": "analysis"
     },
     {
-      "note": "09/02/25- Sen. Floor Analyses",
-      "links": [
-        {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB821&analysisId=392039&analyzingOffice=Sen.+Floor+Analyses",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "2025-09-02",
-      "classification": "analysis"
-    },
-    {
       "note": "09/04/25- ASSEMBLY FLOOR ANALYSIS",
       "links": [
         {
@@ -653,6 +642,17 @@
         }
       ],
       "date": "2025-09-04",
+      "classification": "analysis"
+    },
+    {
+      "note": "08/16/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB821&analysisId=404027&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-16",
       "classification": "analysis"
     }
   ],

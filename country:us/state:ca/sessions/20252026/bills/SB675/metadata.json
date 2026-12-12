@@ -19,11 +19,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "California Environmental Quality Act: environmental leadership development projects: streamlining."
+      "title": "Beverage containers: processing payments."
     },
     {
       "note": "",
-      "title": "Beverage containers: processing payments."
+      "title": "California Environmental Quality Act: environmental leadership development projects: streamlining."
     }
   ],
   "other_identifiers": [
@@ -552,7 +552,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on E.Q. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on E.Q.",
+      "description": "From committee: Be re-referred to Com. on E.Q. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5823.) Re-referred to Com. on E.Q.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -561,9 +561,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on E.Q. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on E.Q.",
+          "name": "Environmental Quality",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Environmental Quality\"}"
         }
       ],
       "_processing": {
@@ -571,19 +571,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 4. Noes 2.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 4. Noes 2. Page 6045.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Environmental Quality",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Environmental Quality\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-28T19:30:39Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 30. Noes 10.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 30. Noes 10. Page 6082.) Ordered to engrossing and enrolling.",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -877,14 +883,25 @@
       "classification": "analysis"
     },
     {
-      "note": "08/27/26- Sen. Floor Analyses",
+      "note": "09/21/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB675&analysisId=405600&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB675&analysisId=406201&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-08-27",
+      "date": "2026-09-21",
+      "classification": "analysis"
+    },
+    {
+      "note": "10/02/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB675&analysisId=406276&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-02",
       "classification": "analysis"
     }
   ],
@@ -909,7 +926,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:42Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-21T14:05:15.167944Z"
   }
 }

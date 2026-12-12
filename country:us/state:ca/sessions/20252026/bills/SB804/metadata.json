@@ -572,7 +572,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 74. Noes 0. Page 6500.) Ordered to the Senate.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -614,7 +614,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on E.M. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on E.M.",
+      "description": "From committee: Be re-referred to Com. on E.M. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5823.) Re-referred to Com. on E.M.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -623,9 +623,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on E.M. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on E.M.",
+          "name": "Emergency Management",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Emergency Management\"}"
         }
       ],
       "_processing": {
@@ -633,19 +633,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 8. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 8. Noes 0. Page 6045.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Emergency Management",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Emergency Management\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-28T19:30:39Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 38. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0. Page 6075.) Ordered to engrossing and enrolling.",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -668,6 +674,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-05T11:18:52Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:27Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 981, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:27Z"
       }
     }
   ],
@@ -810,6 +840,17 @@
         }
       ],
       "date": "2026-08-31",
+      "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB804&version=20250SB80489CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
       "classification": ""
     }
   ],
@@ -979,7 +1020,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-05T11:18:52Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-05T11:25:29.671092Z"
   }
 }

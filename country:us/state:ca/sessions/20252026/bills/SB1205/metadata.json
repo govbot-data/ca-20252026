@@ -448,7 +448,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 5997.) Ordered to engrossing and enrolling.",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -586,6 +586,17 @@
       ],
       "date": "2026-08-30",
       "classification": ""
+    },
+    {
+      "note": "09/20/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB1205&version=20250SB120593CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-20",
+      "classification": ""
     }
   ],
   "documents": [
@@ -689,14 +700,14 @@
       "classification": "analysis"
     },
     {
-      "note": "08/26/26- Sen. Floor Analyses",
+      "note": "11/24/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1205&analysisId=405420&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1205&analysisId=406524&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-08-26",
+      "date": "2026-11-24",
       "classification": "analysis"
     }
   ],
@@ -720,7 +731,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:41Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-21T13:53:14.442023Z"
   }
 }

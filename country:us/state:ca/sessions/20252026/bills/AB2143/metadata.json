@@ -265,7 +265,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0. Page 5373.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -415,7 +415,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 37. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 0. Page 5561.).",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -491,22 +491,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Irwin",
-      "classification": "author",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Irwin\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Aguiar-Curry",
-      "classification": "coauthor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Aguiar-Curry\"}",
-      "organization_id": null
-    },
-    {
       "name": "Alanis",
       "classification": "coauthor",
       "entity_type": "person",
@@ -536,6 +520,22 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Macedo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Irwin",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Irwin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Aguiar-Curry",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Aguiar-Curry\"}",
       "organization_id": null
     }
   ],
@@ -616,6 +616,17 @@
         }
       ],
       "date": "2026-08-24",
+      "classification": ""
+    },
+    {
+      "note": "09/18/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB2143&version=20250AB214393CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-18",
       "classification": ""
     }
   ],
@@ -751,7 +762,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-20T12:20:22Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-09-20T12:33:57.879785Z"
   }
 }

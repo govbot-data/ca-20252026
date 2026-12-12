@@ -19,11 +19,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Transportation funding: State Transportation Improvement Program: Active Transportation Program."
+      "title": "Wildfire prevention: California Wildfire Mitigation Financial Assistance Program."
     },
     {
       "note": "",
-      "title": "Wildfire prevention: California Wildfire Mitigation Financial Assistance Program."
+      "title": "Transportation funding: State Transportation Improvement Program: Active Transportation Program."
     },
     {
       "note": "",
@@ -451,7 +451,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 52. Noes 19. Page 6743.) Ordered to the Senate.",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -493,7 +493,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on L. GOV.",
+      "description": "From committee: Be re-referred to Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 6094.) Re-referred to Com. on L. GOV.",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -502,9 +502,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on L. GOV.",
+          "name": "Local Government",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Local Government\"}"
         }
       ],
       "_processing": {
@@ -512,19 +512,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 5. Noes 2.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 5. Noes 2. Page 6104.)",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Local Government",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Local Government\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-29T13:09:21Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 28. Noes 10.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 29. Noes 10. Page 6149.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -547,6 +553,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-09T12:19:15Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:30Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 1039, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:30Z"
       }
     }
   ],
@@ -648,6 +678,17 @@
         }
       ],
       "date": "2026-09-02",
+      "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB1423&version=20250SB142392CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
       "classification": ""
     }
   ],
@@ -761,7 +802,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-09T12:19:15Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-09T12:33:45.725729Z"
   }
 }

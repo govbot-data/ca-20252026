@@ -479,7 +479,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate.",
+      "description": "Read third time. Urgency clause adopted. Passed. (Ayes 73. Noes 0. Page 7076.) Ordered to the Senate.",
       "date": "2026-09-01",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -514,7 +514,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0. Page 6251.) Ordered to engrossing and enrolling.",
       "date": "2026-09-01",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -1142,6 +1142,17 @@
       ],
       "date": "2026-09-04",
       "classification": ""
+    },
+    {
+      "note": "09/20/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB931&version=20250SB93190CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-20",
+      "classification": ""
     }
   ],
   "documents": [
@@ -1256,14 +1267,14 @@
       "classification": "analysis"
     },
     {
-      "note": "09/01/26- Sen. Floor Analyses",
+      "note": "11/24/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB931&analysisId=406139&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB931&analysisId=406498&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-09-01",
+      "date": "2026-11-24",
       "classification": "analysis"
     }
   ],
@@ -1287,7 +1298,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:42Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-09-21T13:55:55.099211Z"
   }
 }

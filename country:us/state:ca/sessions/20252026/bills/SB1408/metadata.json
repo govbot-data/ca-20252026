@@ -412,6 +412,17 @@
       ],
       "date": "2026-08-30",
       "classification": ""
+    },
+    {
+      "note": "09/20/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB1408&version=20250SB140895CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-20",
+      "classification": ""
     }
   ],
   "documents": [
@@ -435,17 +446,6 @@
         }
       ],
       "date": "2026-04-17",
-      "classification": "analysis"
-    },
-    {
-      "note": "04/24/26- Sen. Floor Analyses",
-      "links": [
-        {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1408&analysisId=396948&analyzingOffice=Sen.+Floor+Analyses",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "2026-04-24",
       "classification": "analysis"
     },
     {
@@ -479,6 +479,17 @@
         }
       ],
       "date": "2026-07-01",
+      "classification": "analysis"
+    },
+    {
+      "note": "10/29/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB1408&analysisId=406424&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-29",
       "classification": "analysis"
     }
   ],

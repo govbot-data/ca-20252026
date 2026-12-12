@@ -374,7 +374,7 @@
       }
     },
     {
-      "description": "Joint Rules 61 and 62 (a) suspended. (Ayes 30. Noes 6.)",
+      "description": "Joint Rules 61 and 62 (a) suspended. (Ayes 30. Noes 6. Page 5859.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -411,7 +411,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 33. Noes 5.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 33. Noes 5. Page 6118.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -694,7 +694,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-29T14:43:03.582630Z"
   }
 }

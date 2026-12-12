@@ -189,7 +189,7 @@
       }
     },
     {
-      "description": "Assembly Rule 63 suspended.",
+      "description": "Assembly Rule 63 suspended. (Ayes 53. Noes 14. Page 5891.)",
       "date": "2026-06-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -199,7 +199,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 57. Noes 18. Page 5896.) Ordered to the Senate.",
       "date": "2026-06-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -233,7 +233,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 29. Noes 9.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 29. Noes 9. Page 5068.) Ordered to engrossing and enrolling.",
       "date": "2026-06-29",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [

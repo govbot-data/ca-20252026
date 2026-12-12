@@ -330,7 +330,7 @@
       }
     },
     {
-      "description": "Re-referred to Coms. on U. & E. and APPR. pursuant to Assembly Rule 51.",
+      "description": "Referred to Coms. on U. & E. and APPR.",
       "date": "2025-07-10",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -338,13 +338,28 @@
       ],
       "related_entities": [
         {
-          "name": "Coms. on U. & E. and APPR. pursuant to Assembly Rule 51.",
+          "name": "Utilities and Energy",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Utilities and Energy\"}"
+        },
+        {
+          "name": "Appropriations",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Appropriations\"}"
         }
       ],
       "_processing": {
-        "log_file_created": "2026-07-21T18:55:39Z"
+        "log_file_created": "2026-12-12T23:04:29Z"
+      }
+    },
+    {
+      "description": "Pursuant to Assembly Rule 51.",
+      "date": "2025-07-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:29Z"
       }
     },
     {
@@ -537,7 +552,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:39Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-07-21T19:09:30.798069Z"
   }
 }

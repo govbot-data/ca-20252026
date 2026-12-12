@@ -18,11 +18,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Planning and zoning: regional housing need allocation."
+      "title": "Regional housing need: methodology: distribution."
     },
     {
       "note": "",
-      "title": "Regional housing need: methodology: distribution."
+      "title": "Planning and zoning: regional housing need allocation."
     },
     {
       "note": "",
@@ -416,7 +416,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 75. Noes 0. Page 6943.) Ordered to the Senate.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -440,7 +440,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 6193.) Ordered to engrossing and enrolling.",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -463,6 +463,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-10T12:14:00Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:32Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 978, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:32Z"
       }
     }
   ],
@@ -564,6 +588,17 @@
         }
       ],
       "date": "2026-09-04",
+      "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB715&version=20250SB71592CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
       "classification": ""
     }
   ],
@@ -667,7 +702,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-10T12:14:00Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-10T12:17:40.037133Z"
   }
 }

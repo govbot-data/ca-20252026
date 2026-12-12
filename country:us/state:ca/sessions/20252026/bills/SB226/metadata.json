@@ -340,7 +340,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on L. GOV.",
+      "description": "From committee: Be re-referred to Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5618.) Re-referred to Com. on L. GOV.",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -349,9 +349,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on L. GOV.",
+          "name": "Local Government",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Local Government\"}"
         }
       ],
       "_processing": {
@@ -359,13 +359,19 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 6. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 6. Noes 0. Page 5925.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Local Government",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Local Government\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-27T18:13:59Z"
       }
@@ -381,7 +387,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 6135.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -404,6 +410,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-09T12:19:15Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 965, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
       }
     }
   ],
@@ -469,6 +499,17 @@
         }
       ],
       "date": "2026-09-01",
+      "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB226&version=20250SB22696CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
       "classification": ""
     }
   ],
@@ -580,7 +621,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-09T12:19:15Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-09-09T12:38:09.026153Z"
   }
 }

@@ -404,7 +404,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on ED. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on ED.",
+      "description": "From committee: Be re-referred to Com. on ED. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5725.) Re-referred to Com. on ED.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -413,9 +413,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on ED. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on ED.",
+          "name": "Education",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Education\"}"
         }
       ],
       "_processing": {
@@ -423,19 +423,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 5. Noes 2.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 5. Noes 2. Page 5924.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Education",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Education\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-27T18:14:00Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 37. Noes 2.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 38. Noes 2. Page 6163.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -685,6 +691,17 @@
       ],
       "date": "2026-08-26",
       "classification": "analysis"
+    },
+    {
+      "note": "10/02/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB632&analysisId=406264&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-02",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -707,7 +724,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:41Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-21T13:57:09.897647Z"
   }
 }

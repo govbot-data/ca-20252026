@@ -18,11 +18,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Climate disasters: civil actions."
+      "title": "Residential heat pump systems: water heaters and HVAC: installations."
     },
     {
       "note": "",
-      "title": "Residential heat pump systems: water heaters and HVAC: installations."
+      "title": "Climate disasters: civil actions."
     }
   ],
   "other_identifiers": [
@@ -503,7 +503,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 60. Noes 8. Page 6385.) Ordered to the Senate.",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -527,7 +527,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 32. Noes 5.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 32. Noes 5. Page 5739.) Ordered to engrossing and enrolling.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -550,6 +550,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-31T14:55:31Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-28",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 738, Statutes of 2026.",
+      "date": "2026-09-28",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
       }
     }
   ],
@@ -676,6 +700,17 @@
       ],
       "date": "2026-08-27",
       "classification": ""
+    },
+    {
+      "note": "09/28/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB222&version=20250SB22292CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-28",
+      "classification": ""
     }
   ],
   "documents": [
@@ -790,14 +825,14 @@
       "classification": "analysis"
     },
     {
-      "note": "08/24/26- Sen. Floor Analyses",
+      "note": "10/20/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB222&analysisId=405063&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB222&analysisId=406415&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-08-24",
+      "date": "2026-10-20",
       "classification": "analysis"
     }
   ],
@@ -822,7 +857,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-31T14:55:31Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-08-31T15:42:37.397079Z"
   }
 }

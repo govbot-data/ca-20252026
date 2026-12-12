@@ -18,11 +18,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Startup venture capital nonprofits: transfers."
+      "title": "Nonprofit mutual benefit corporations: formation."
     },
     {
       "note": "",
-      "title": "Nonprofit mutual benefit corporations: formation."
+      "title": "Startup venture capital nonprofits: transfers."
     },
     {
       "note": "",
@@ -565,7 +565,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 39. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 39. Noes 0. Page 5587.).",
       "date": "2026-08-20",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -873,7 +873,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-29T14:30:28.715265Z"
   }
 }

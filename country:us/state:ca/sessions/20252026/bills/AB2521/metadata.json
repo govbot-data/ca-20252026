@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "San Francisco Bay Conservation and Development Commission."
+      "title": "Sustainable groundwater management."
     },
     {
       "note": "",
-      "title": "Sustainable groundwater management."
+      "title": "San Francisco Bay Conservation and Development Commission."
     }
   ],
   "other_identifiers": [
@@ -214,7 +214,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 60. Noes 9.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 60. Noes 9. Page 5466.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -473,7 +473,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-14T08:21:24Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-08-14T08:49:23.282637Z"
   }
 }

@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Teachers: bilingual teachers: online database and pipeline."
+      "title": "Teachers: bilingual teacher credentialing pathways."
     },
     {
       "note": "",
-      "title": "Teachers: bilingual teacher credentialing pathways."
+      "title": "Teachers: bilingual teachers: online database and pipeline."
     }
   ],
   "other_identifiers": [
@@ -216,7 +216,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0. Page 5313.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -498,7 +498,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-14T08:21:24Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-08-14T08:54:14.933467Z"
   }
 }

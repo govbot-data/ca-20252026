@@ -20,7 +20,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Emergency preparedness: electric vehicle fast charging infrastructure."
+      "title": "Emergency preparedness: direct current fast charging station sites."
     },
     {
       "note": "",
@@ -32,7 +32,7 @@
     },
     {
       "note": "",
-      "title": "Emergency preparedness: direct current fast charging station sites."
+      "title": "Emergency preparedness: electric vehicle fast charging infrastructure."
     }
   ],
   "other_identifiers": [
@@ -276,7 +276,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 72. Noes 1.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 72. Noes 1. Page 5385.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -427,7 +427,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 31. Noes 2.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 31. Noes 2. Page 5700.).",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -697,6 +697,17 @@
       ],
       "date": "2026-08-25",
       "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2543&analysisId=406370&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -719,7 +730,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-28T14:56:18Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-28T15:05:51.173361Z"
   }
 }

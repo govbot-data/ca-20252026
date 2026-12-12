@@ -49,7 +49,7 @@
       }
     },
     {
-      "description": "Read. Adopted. (Ayes 36. Noes 0.)",
+      "description": "Read. Adopted. (Ayes 37. Noes 0. Page 5352.)",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -65,6 +65,14 @@
   ],
   "sponsorships": [
     {
+      "name": "Archuleta",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Archuleta\"}",
+      "organization_id": null
+    },
+    {
       "name": "Allen",
       "classification": "coauthor",
       "entity_type": "person",
@@ -78,14 +86,6 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Arregu\\u00edn\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Archuleta",
-      "classification": "author",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Archuleta\"}",
       "organization_id": null
     },
     {
@@ -360,6 +360,17 @@
       ],
       "date": "2026-08-06",
       "classification": ""
+    },
+    {
+      "note": "08/14/26 - Enrolled",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SR135&version=20250SR13598ENR",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-14",
+      "classification": ""
     }
   ],
   "documents": [
@@ -393,7 +404,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-14T08:21:24Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-08-14T09:40:20.286094Z"
   }
 }

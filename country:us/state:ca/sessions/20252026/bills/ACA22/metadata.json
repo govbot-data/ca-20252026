@@ -123,13 +123,13 @@
       }
     },
     {
-      "description": "(Ayes 36. Noes 0.)",
+      "description": "(Ayes 35. Noes 1. Page 5018.)",
       "date": "2026-06-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T18:55:38Z"
+        "log_file_created": "2026-12-12T23:04:32Z"
       }
     },
     {
@@ -139,6 +139,16 @@
       "classification": [
         "withdrawal"
       ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T18:55:38Z"
+      }
+    },
+    {
+      "description": "(Ayes 36. Noes 0.)",
+      "date": "2026-06-25",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:55:38Z"
@@ -155,17 +165,14 @@
       }
     },
     {
-      "description": "Adopted and to Assembly. (Ayes 35. Noes 1.)",
+      "description": "Adopted and to Assembly. (Ayes 35. Noes 1. Page 5018.)",
       "date": "2026-06-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "amendment-passage",
         "passage"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:38Z"
-      }
+      "related_entities": []
     },
     {
       "description": "In Assembly. Ordered to Engrossing and Enrolling.",
@@ -292,7 +299,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:38Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-07-22T12:44:18.354519Z"
   }
 }

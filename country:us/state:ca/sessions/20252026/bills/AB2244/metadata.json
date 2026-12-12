@@ -18,11 +18,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Wholesale food: frozen food."
+      "title": "California Certified food standard."
     },
     {
       "note": "",
-      "title": "California Certified food standard."
+      "title": "Wholesale food: frozen food."
     }
   ],
   "other_identifiers": [
@@ -263,7 +263,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 74. Noes 0.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 74. Noes 0. Page 5476.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -475,7 +475,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 31. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 32. Noes 0. Page 6030.).",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -742,6 +742,17 @@
       ],
       "date": "2026-09-02",
       "classification": ""
+    },
+    {
+      "note": "09/28/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB2244&version=20250AB224490CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-28",
+      "classification": ""
     }
   ],
   "documents": [
@@ -888,7 +899,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-09-29T14:27:35.109775Z"
   }
 }

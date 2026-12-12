@@ -257,7 +257,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on L. GOV.",
+      "description": "From committee: Be re-referred to Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5522.) Re-referred to Com. on L. GOV.",
       "date": "2026-08-18",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -266,9 +266,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on L. GOV.",
+          "name": "Local Government",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Local Government\"}"
         }
       ],
       "_processing": {
@@ -286,13 +286,19 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 6. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 6. Noes 0. Page 5570.)",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Local Government",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Local Government\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-20T07:47:45Z"
       }
@@ -311,7 +317,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 5686.) Ordered to engrossing and enrolling.",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -427,6 +433,17 @@
       ],
       "date": "2026-08-25",
       "classification": ""
+    },
+    {
+      "note": "09/18/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB1187&version=20250SB118795CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-18",
+      "classification": ""
     }
   ],
   "documents": [
@@ -521,7 +538,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-19T12:04:23Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-19T12:07:52.979954Z"
   }
 }

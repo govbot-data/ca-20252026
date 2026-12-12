@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Horse racing: out-of-state thoroughbred races: Delaware Handicap."
+      "title": "Workers' compensation: professional athletes."
     },
     {
       "note": "",
-      "title": "Workers' compensation: professional athletes."
+      "title": "Horse racing: out-of-state thoroughbred races: Delaware Handicap."
     },
     {
       "note": "",
@@ -312,7 +312,7 @@
       }
     },
     {
-      "description": "Joint Rule 61 suspended.",
+      "description": "Joint Rule 61(b) suspended. (Ayes 73. Noes 0. Page 6871.)",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -377,17 +377,7 @@
       }
     },
     {
-      "description": "Assembly Rule 63 suspended.",
-      "date": "2026-08-31",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-09-01T12:35:04Z"
-      }
-    },
-    {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 74. Noes 0. Page 7049.) Ordered to the Senate.",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -397,7 +387,7 @@
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-09-01T12:35:04Z"
+        "log_file_created": "2026-12-12T23:04:27Z"
       }
     },
     {
@@ -421,7 +411,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 34. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 35. Noes 0. Page 6246.) Ordered to engrossing and enrolling.",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -567,6 +557,17 @@
       ],
       "date": "2026-09-04",
       "classification": ""
+    },
+    {
+      "note": "09/19/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB795&version=20250SB79593CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-19",
+      "classification": ""
     }
   ],
   "documents": [
@@ -615,14 +616,14 @@
       "classification": "analysis"
     },
     {
-      "note": "08/31/26- Sen. Floor Analyses",
+      "note": "09/21/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB795&analysisId=406126&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB795&analysisId=406212&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-08-31",
+      "date": "2026-09-21",
       "classification": "analysis"
     }
   ],
@@ -647,7 +648,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:42Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-21T14:01:41.560047Z"
   }
 }

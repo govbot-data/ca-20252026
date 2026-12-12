@@ -27,11 +27,11 @@
     },
     {
       "note": "",
-      "title": "Personal Income Tax Law and Corporation Tax Law: credits: local news organizations."
+      "title": "Personal Income Tax Law and Corporation Tax Law: credits: local news organizations: business expense deduction: excessive employee remuneration."
     },
     {
       "note": "",
-      "title": "Personal Income Tax Law and Corporation Tax Law: credits: local news organizations: business expense deduction: excessive employee remuneration."
+      "title": "Personal Income Tax Law and Corporation Tax Law: credits: local news organizations."
     }
   ],
   "other_identifiers": [
@@ -284,7 +284,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 63. Noes 10.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 63. Noes 10. Page 5455.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -510,7 +510,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 29. Noes 10.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 10. Page 6162.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -534,7 +534,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 59. Noes 15.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 59. Noes 15. Page 6983.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -557,6 +557,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-16T12:33:46Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State - Chapter 849, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
       }
     }
   ],
@@ -743,6 +767,17 @@
       ],
       "date": "2026-09-04",
       "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB2222&version=20250AB222288CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
+      "classification": ""
     }
   ],
   "documents": [
@@ -899,7 +934,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-16T12:33:46Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-09-16T12:43:21.801341Z"
   }
 }

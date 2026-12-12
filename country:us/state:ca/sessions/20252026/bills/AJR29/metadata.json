@@ -160,7 +160,7 @@
       }
     },
     {
-      "description": "Adopted and to Assembly. (Ayes 29. Noes 9.)",
+      "description": "Adopted and to Assembly. (Ayes 29. Noes 9. Page 5354.)",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -754,7 +754,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-21T07:52:43Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-08-21T08:05:03.005941Z"
   }
 }

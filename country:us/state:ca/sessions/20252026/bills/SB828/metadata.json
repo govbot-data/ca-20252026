@@ -24,11 +24,11 @@
     },
     {
       "note": "",
-      "title": "Planning and Zoning Law: general plan: land use element."
+      "title": "Fireworks licenses and permits: criminal convictions: local jurisdictions."
     },
     {
       "note": "",
-      "title": "Fireworks licenses and permits: criminal convictions: local jurisdictions."
+      "title": "Planning and Zoning Law: general plan: land use element."
     },
     {
       "note": "",
@@ -615,7 +615,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on E.M. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on E.M.",
+      "description": "From committee: Be re-referred to Com. on E.M. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5823.) Re-referred to Com. on E.M.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -624,9 +624,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on E.M. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on E.M.",
+          "name": "Emergency Management",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Emergency Management\"}"
         }
       ],
       "_processing": {
@@ -634,13 +634,19 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 8. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 8. Noes 0. Page 6045.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Emergency Management",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Emergency Management\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-28T19:30:39Z"
       }
@@ -656,7 +662,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 6136.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -1003,7 +1009,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-29T14:15:45.089706Z"
   }
 }

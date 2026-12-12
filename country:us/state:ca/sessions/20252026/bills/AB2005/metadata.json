@@ -417,7 +417,7 @@
       }
     },
     {
-      "description": "Read third time. Refused passage. (Ayes 18. Noes 11.).",
+      "description": "Read third time. Refused passage. (Ayes 18. Noes 11. Page 5813.).",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -431,7 +431,7 @@
       }
     },
     {
-      "description": "Reconsideration granted. (Ayes 30. Noes 6.)",
+      "description": "Reconsideration granted. (Ayes 30. Noes 6. Page 5860.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -732,7 +732,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-31T14:55:31Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-08-31T14:59:33.942300Z"
   }
 }

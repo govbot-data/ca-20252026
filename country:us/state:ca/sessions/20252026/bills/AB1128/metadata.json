@@ -20,15 +20,15 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Mobilehome parks: rent caps."
-    },
-    {
-      "note": "",
       "title": "Teacher credentialing: clinical practice: student teacher compensation."
     },
     {
       "note": "",
       "title": "California Student Teacher Support Grant Program."
+    },
+    {
+      "note": "",
+      "title": "Mobilehome parks: rent caps."
     }
   ],
   "other_identifiers": [
@@ -360,7 +360,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 25. Noes 10.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 25. Noes 10. Page 5837.).",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -402,7 +402,7 @@
       }
     },
     {
-      "description": "Joint Rule 62(a), file notice suspended.",
+      "description": "Joint Rule 62(a), file notice suspended. (Page 6646.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -424,7 +424,7 @@
       }
     },
     {
-      "description": "Assembly refused to concur in Senate amendments.",
+      "description": "Assembly refused to concur in Senate amendments. (Ayes 28. Noes 18. Page 7081.)",
       "date": "2026-09-01",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -642,7 +642,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-02T12:05:46Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-09-02T12:08:50.813502Z"
   }
 }

@@ -49,7 +49,7 @@
       }
     },
     {
-      "description": "Read. Adopted. (Ayes 40. Noes 0.)",
+      "description": "Read. Adopted. (Ayes 40. Noes 0. Page 5309.)",
       "date": "2026-08-10",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -64,22 +64,6 @@
     }
   ],
   "sponsorships": [
-    {
-      "name": "Alvarado-Gil",
-      "classification": "author",
-      "entity_type": "person",
-      "primary": true,
-      "person_id": "~{\"name\": \"Alvarado-Gil\"}",
-      "organization_id": null
-    },
-    {
-      "name": "Archuleta",
-      "classification": "coauthor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Archuleta\"}",
-      "organization_id": null
-    },
     {
       "name": "Choi",
       "classification": "coauthor",
@@ -151,6 +135,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"Weber Pierson\"}",
       "organization_id": null
+    },
+    {
+      "name": "Alvarado-Gil",
+      "classification": "author",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Alvarado-Gil\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Archuleta",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Archuleta\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -175,6 +175,17 @@
         }
       ],
       "date": "2026-06-29",
+      "classification": ""
+    },
+    {
+      "note": "08/12/26 - Enrolled",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SR121&version=20250SR12198ENR",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-12",
       "classification": ""
     }
   ],

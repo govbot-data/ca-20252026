@@ -19,11 +19,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Zoning hearings."
+      "title": "Peace officers: qualifications."
     },
     {
       "note": "",
-      "title": "Peace officers: qualifications."
+      "title": "Zoning hearings."
     }
   ],
   "other_identifiers": [
@@ -407,7 +407,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 57. Noes 17. Page 6523.) Ordered to the Senate.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -449,7 +449,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on PUB. S. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on PUB. S.",
+      "description": "From committee: Be re-referred to Com. on PUB. S. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5823.) Re-referred to Com. on PUB. S.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -458,9 +458,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on PUB. S. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on PUB. S.",
+          "name": "Public Safety",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Public Safety\"}"
         }
       ],
       "_processing": {
@@ -468,19 +468,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 5. Noes 1.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 5. Noes 1. Page 6046.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Public Safety",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Public Safety\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-28T19:30:39Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 30. Noes 10.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 30. Noes 10. Page 6070.) Ordered to engrossing and enrolling.",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -503,6 +509,28 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-05T11:18:52Z"
+      }
+    },
+    {
+      "description": "Vetoed by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
+      }
+    },
+    {
+      "description": "In Senate. Consideration of Governor's veto pending.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:28Z"
       }
     }
   ],
@@ -727,6 +755,17 @@
       ],
       "date": "2026-08-27",
       "classification": "analysis"
+    },
+    {
+      "note": "10/05/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB938&analysisId=406285&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-05",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -750,7 +789,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-05T11:18:52Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-09-05T11:30:15.226052Z"
   }
 }

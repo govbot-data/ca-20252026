@@ -88,7 +88,7 @@
       }
     },
     {
-      "description": "Read. Adopted. (Ayes 36. Noes 0.) Ordered to the Assembly.",
+      "description": "Read. Adopted. (Ayes 36. Noes 0. Page 5358.) Ordered to the Assembly.",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -145,7 +145,7 @@
       }
     },
     {
-      "description": "Read. Adopted. Ordered to the Senate.",
+      "description": "Read. Adopted. (Ayes 78. Noes 0. Page 6276.) Ordered to the Senate.",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -321,7 +321,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-25T07:50:40Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-08-25T08:24:34.994872Z"
   }
 }

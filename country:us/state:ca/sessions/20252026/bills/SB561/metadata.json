@@ -444,7 +444,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on JUD. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on JUD.",
+      "description": "From committee: Be re-referred to Com. on JUD. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5823.) Re-referred to Com. on JUD.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -453,9 +453,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on JUD. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on JUD.",
+          "name": "Judiciary",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Judiciary\"}"
         }
       ],
       "_processing": {
@@ -463,13 +463,19 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 9. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 9. Noes 0. Page 5925.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Judiciary\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-27T18:13:59Z"
       }
@@ -485,7 +491,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 6135.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -766,7 +772,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-29T14:15:58.938329Z"
   }
 }

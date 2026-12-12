@@ -19,7 +19,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Abortion or gender-affirming health care services: investigations, subpoenas, or summons."
+      "title": "Legally protected health care activity: inquiries, investigations, subpoenas, or summons."
     },
     {
       "note": "",
@@ -27,7 +27,7 @@
     },
     {
       "note": "",
-      "title": "Legally protected health care activity: inquiries, investigations, subpoenas, or summons."
+      "title": "Abortion or gender-affirming health care services: investigations, subpoenas, or summons."
     }
   ],
   "other_identifiers": [
@@ -240,7 +240,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 60. Noes 17.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 60. Noes 17. Page 5451.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -420,7 +420,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 29. Noes 10.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 29. Noes 10. Page 5919.).",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -617,6 +617,17 @@
       ],
       "date": "2026-09-01",
       "classification": ""
+    },
+    {
+      "note": "09/26/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1930&version=20250AB193092CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-26",
+      "classification": ""
     }
   ],
   "documents": [
@@ -766,7 +777,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-27T12:49:24Z",
+    "logs_latest_update": "2026-12-12T23:04:28Z",
     "text_extraction_latest_update": "2026-09-27T12:51:44.870459Z"
   }
 }

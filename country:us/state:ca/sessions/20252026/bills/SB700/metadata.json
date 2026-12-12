@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Bank on California Program."
+      "title": "California Firefighter Cancer Prevention and Research Program."
     },
     {
       "note": "",
-      "title": "California Firefighter Cancer Prevention and Research Program."
+      "title": "Bank on California Program."
     }
   ],
   "other_identifiers": [
@@ -469,7 +469,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on B. P. & E.D. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on B. P. & E.D.",
+      "description": "From committee: Be re-referred to Com. on B. P. & E.D. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5726.) Re-referred to Com. on B. P. & E.D.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -478,9 +478,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on B. P. & E.D. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on B. P. & E.D.",
+          "name": "Business, Professions and Economic Development",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Business, Professions and Economic Development\"}"
         }
       ],
       "_processing": {
@@ -488,19 +488,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 9. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 9. Noes 0. Page 5924.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Business, Professions and Economic Development",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Business, Professions and Economic Development\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-27T18:14:00Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 6029.) Ordered to engrossing and enrolling.",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -750,7 +756,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-29T13:59:44.125646Z"
   }
 }

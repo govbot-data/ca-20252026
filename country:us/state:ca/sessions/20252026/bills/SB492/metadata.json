@@ -288,7 +288,7 @@
       }
     },
     {
-      "description": "Assembly Rule 96 suspended.",
+      "description": "Assembly Rule 96 suspended. (Ayes 56. Noes 18. Page 6920.)",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -485,6 +485,17 @@
         }
       ],
       "date": "2026-08-30",
+      "classification": "analysis"
+    },
+    {
+      "note": "09/01/26- Sen. Floor Analyses",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB492&analysisId=406140&analyzingOffice=Sen.+Floor+Analyses",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-01",
       "classification": "analysis"
     }
   ],

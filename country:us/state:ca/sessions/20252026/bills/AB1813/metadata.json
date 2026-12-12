@@ -19,11 +19,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Public Utilities Commission."
+      "title": "Public Utilities Commission: customer renewable energy subscription programs."
     },
     {
       "note": "",
-      "title": "Public Utilities Commission: customer renewable energy subscription programs."
+      "title": "Public Utilities Commission."
     }
   ],
   "other_identifiers": [
@@ -375,7 +375,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 10.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 30. Noes 10. Page 6156.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -399,7 +399,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 52. Noes 12.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 52. Noes 12. Page 6964.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -422,6 +422,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-15T12:42:02Z"
+      }
+    },
+    {
+      "description": "Vetoed by Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-veto"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:29Z"
       }
     }
   ],
@@ -611,6 +623,17 @@
       ],
       "date": "2026-08-30",
       "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB1813&analysisId=406329&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -634,7 +657,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-15T12:42:02Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-09-15T12:45:42.946120Z"
   }
 }

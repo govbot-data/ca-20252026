@@ -97,23 +97,6 @@
       }
     },
     {
-      "description": "From committee chair, with author's amendments: Amend, and re-refer to Com. on B.&F. Read second time and amended.",
-      "date": "2025-03-25",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [
-        "amendment-introduction",
-        "amendment-passage",
-        "committee-passage",
-        "reading-1",
-        "reading-2",
-        "referral-committee"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:29Z"
-      }
-    },
-    {
       "description": "Re-referred to Com. on B.&F.",
       "date": "2025-03-25",
       "organization_id": "~{\"classification\": \"lower\"}",

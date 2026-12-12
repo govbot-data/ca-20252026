@@ -238,7 +238,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 52. Noes 12.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 52. Noes 12. Page 5490.)",
       "date": "2026-05-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -433,7 +433,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 28. Noes 9.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 28. Noes 9. Page 6081.).",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -457,7 +457,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 56. Noes 8.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 56. Noes 8. Page 6892.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -480,6 +480,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-11T12:17:52Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:32Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State - Chapter 853, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:32Z"
       }
     }
   ],
@@ -592,6 +616,17 @@
         }
       ],
       "date": "2026-09-03",
+      "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB1883&version=20250AB188391CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
       "classification": ""
     }
   ],
@@ -742,7 +777,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-11T12:17:52Z",
+    "logs_latest_update": "2026-12-12T23:04:32Z",
     "text_extraction_latest_update": "2026-09-11T12:28:27.066084Z"
   }
 }

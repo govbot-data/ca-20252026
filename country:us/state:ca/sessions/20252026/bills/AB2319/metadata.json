@@ -239,7 +239,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 73. Noes 3.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 73. Noes 3. Page 5313.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -443,7 +443,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 33. Noes 5.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 33. Noes 5. Page 6129.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -467,7 +467,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 72. Noes 2.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 72. Noes 2. Page 6919.).",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -651,6 +651,17 @@
       ],
       "date": "2026-09-03",
       "classification": ""
+    },
+    {
+      "note": "09/19/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260AB2319&version=20250AB231991CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-19",
+      "classification": ""
     }
   ],
   "documents": [
@@ -808,7 +819,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-20T12:20:22Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-09-20T12:25:07.486249Z"
   }
 }

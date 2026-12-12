@@ -21,7 +21,7 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Housing element compliance: Housing Accountability Act: housing disapprovals."
+      "title": "General plan: annual report: suite-style student housing quarters."
     },
     {
       "note": "",
@@ -29,7 +29,7 @@
     },
     {
       "note": "",
-      "title": "General plan: annual report: suite-style student housing quarters."
+      "title": "Housing element compliance: Housing Accountability Act: housing disapprovals."
     }
   ],
   "other_identifiers": [
@@ -465,7 +465,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 59. Noes 13. Page 6413.) Ordered to the Senate.",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -507,7 +507,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on HOUSING pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on HOUSING.",
+      "description": "From committee: Be re-referred to Com. on HOUSING pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5725.) Re-referred to Com. on HOUSING.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -516,9 +516,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on HOUSING pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on HOUSING.",
+          "name": "Housing",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Housing\"}"
         }
       ],
       "_processing": {
@@ -526,19 +526,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 8. Noes 2.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 8. Noes 2. Page 6046.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Housing",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Housing\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-28T19:30:39Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 30. Noes 9.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 30. Noes 9. Page 6127.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -561,6 +567,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-09T12:19:15Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-29",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:27Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 802, Statutes of 2026.",
+      "date": "2026-09-29",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:27Z"
       }
     }
   ],
@@ -696,6 +726,17 @@
       ],
       "date": "2026-09-01",
       "classification": ""
+    },
+    {
+      "note": "09/29/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB457&version=20250SB45789CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-29",
+      "classification": ""
     }
   ],
   "documents": [
@@ -830,7 +871,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-09T12:19:15Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-09T12:25:28.934100Z"
   }
 }

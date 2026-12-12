@@ -20,11 +20,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Public postsecondary education: general education history and government courses: civic engagement, civic discord, democracy, and democratic institutions."
+      "title": "Public postsecondary education: American Institutions and Ideals courses: civic engagement, civic discord, democracy, and democratic institutions: recommendations report."
     },
     {
       "note": "",
-      "title": "Public postsecondary education: American Institutions and Ideals courses: civic engagement, civic discord, democracy, and democratic institutions: recommendations report."
+      "title": "Public postsecondary education: general education history and government courses: civic engagement, civic discord, democracy, and democratic institutions."
     }
   ],
   "other_identifiers": [
@@ -321,7 +321,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 37. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 0. Page 1552.).",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -554,7 +554,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-09-29T13:56:34.816290Z"
   }
 }

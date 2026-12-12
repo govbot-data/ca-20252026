@@ -307,7 +307,7 @@
       }
     },
     {
-      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate. (Ayes 56. Noes 7.).",
+      "description": "Read third time. Urgency clause adopted. Passed. Ordered to the Senate. (Ayes 56. Noes 7. Page 5617.).",
       "date": "2026-06-08",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -512,7 +512,7 @@
       }
     },
     {
-      "description": "Assembly Rule 63 suspended.",
+      "description": "Assembly Rule 63 suspended. (Page 7055.)",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -522,7 +522,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 58. Noes 7.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 58. Noes 7. Page 7055.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -839,7 +839,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-17T12:35:46Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-17T12:40:37.447843Z"
   }
 }

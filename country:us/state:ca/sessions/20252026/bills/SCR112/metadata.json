@@ -171,16 +171,13 @@
     {
       "description": "Action rescinded whereby resolution was read, adopted, and ordered to the Senate.",
       "date": "2026-03-05",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "amendment-passage",
         "passage",
         "reading-1"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:31Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Ordered to third reading.",
@@ -294,7 +291,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 37. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 37. Noes 0. Page 4861.) Ordered to engrossing and enrolling.",
       "date": "2026-06-18",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [

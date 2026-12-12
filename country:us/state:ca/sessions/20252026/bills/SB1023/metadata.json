@@ -360,7 +360,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 31. Noes 1.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 31. Noes 1. Page 5755.) Ordered to engrossing and enrolling.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -384,7 +384,7 @@
       }
     },
     {
-      "description": "Reconsideration granted. (Ayes 38. Noes 0.)",
+      "description": "Reconsideration granted. (Ayes 38. Noes 0. Page 5757.)",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -394,7 +394,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 30. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 30. Noes 0. Page 5757.) Ordered to engrossing and enrolling.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -518,6 +518,17 @@
       ],
       "date": "2026-08-27",
       "classification": ""
+    },
+    {
+      "note": "09/26/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB1023&version=20250SB102395CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-26",
+      "classification": ""
     }
   ],
   "documents": [
@@ -631,7 +642,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-27T12:49:24Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-27T12:52:26.079589Z"
   }
 }

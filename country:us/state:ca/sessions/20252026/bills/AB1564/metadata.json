@@ -207,7 +207,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 65. Noes 4.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 65. Noes 4. Page 5354.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -252,7 +252,7 @@
       }
     },
     {
-      "description": "Joint Rule 62(a) suspended. (Ayes 26. Noes 7.)",
+      "description": "Joint Rule 62(a) suspended. (Ayes 27. Noes 7. Page 4897.)",
       "date": "2026-06-22",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -484,7 +484,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-14T08:21:25Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-08-14T10:18:59.086353Z"
   }
 }

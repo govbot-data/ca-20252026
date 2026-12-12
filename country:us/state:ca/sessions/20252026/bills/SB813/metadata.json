@@ -18,19 +18,19 @@
   "other_titles": [
     {
       "note": "",
-      "title": "California Artificial Intelligence Standards and Safety Commission: artificial intelligence safety standards."
-    },
-    {
-      "note": "",
       "title": "California AI Standards and Safety Commission: independent verification organizations."
     },
     {
       "note": "",
-      "title": "Multistakeholder regulatory organizations."
+      "title": "Occupational therapy."
     },
     {
       "note": "",
-      "title": "Occupational therapy."
+      "title": "California Artificial Intelligence Standards and Safety Commission: artificial intelligence safety standards."
+    },
+    {
+      "note": "",
+      "title": "Multistakeholder regulatory organizations."
     }
   ],
   "other_identifiers": [
@@ -508,7 +508,7 @@
       }
     },
     {
-      "description": "Assembly Rule 96 suspended.",
+      "description": "Assembly Rule 96 suspended. (Ayes 54. Noes 18. Page 6369.)",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -557,7 +557,7 @@
       }
     },
     {
-      "description": "Joint Rule 61(b)(16) suspended.",
+      "description": "Joint Rule 61(b)(16) suspended. (Ayes 61. Noes 0. Page 6562.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -594,7 +594,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 67. Noes 6. Page 6872.) Ordered to the Senate.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -618,7 +618,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 37. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0. Page 6155.) Ordered to engrossing and enrolling.",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -908,14 +908,14 @@
       "classification": "analysis"
     },
     {
-      "note": "08/30/26- Sen. Floor Analyses",
+      "note": "09/22/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB813&analysisId=405892&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB813&analysisId=406214&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-08-30",
+      "date": "2026-09-22",
       "classification": "analysis"
     }
   ],
@@ -939,7 +939,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-10T12:14:00Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-10T12:18:16.219979Z"
   }
 }

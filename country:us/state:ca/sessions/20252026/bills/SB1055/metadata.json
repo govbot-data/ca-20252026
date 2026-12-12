@@ -339,7 +339,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 56. Noes 5. Page 6148.) Ordered to the Senate.",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -363,7 +363,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 38. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0. Page 5488.) Ordered to engrossing and enrolling.",
       "date": "2026-08-17",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -603,7 +603,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-01T12:35:04Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-01T12:50:35.337650Z"
   }
 }

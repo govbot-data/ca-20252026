@@ -20,6 +20,14 @@
   "other_titles": [
     {
       "note": "",
+      "title": "Elected officials and judges."
+    },
+    {
+      "note": "",
+      "title": "Data brokers: deletion of personal information of elected officials and judges."
+    },
+    {
+      "note": "",
       "title": "California Public Records Act: personal information of elected and appointed officials."
     },
     {
@@ -29,14 +37,6 @@
     {
       "note": "",
       "title": "California Public Records Act."
-    },
-    {
-      "note": "",
-      "title": "Data brokers: deletion of personal information of elected officials and judges."
-    },
-    {
-      "note": "",
-      "title": "Elected officials and judges."
     }
   ],
   "other_identifiers": [
@@ -517,7 +517,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 39. Noes 0.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 40. Noes 0. Page 5907.).",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -848,7 +848,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:26Z",
     "text_extraction_latest_update": "2026-09-29T14:22:10.015978Z"
   }
 }

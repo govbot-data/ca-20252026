@@ -21,11 +21,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Taxation: tax expenditures: California Tax Expenditure Review Board."
+      "title": "Taxation: tax expenditures: Legislative Analyst's Office: report and recommendation."
     },
     {
       "note": "",
-      "title": "Taxation: tax expenditures: Legislative Analyst's Office: report and recommendation."
+      "title": "Taxation: tax expenditures: California Tax Expenditure Review Board."
     }
   ],
   "other_identifiers": [
@@ -448,7 +448,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 30. Noes 10.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 30. Noes 10. Page 5691.) Ordered to engrossing and enrolling.",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -685,6 +685,17 @@
       ],
       "date": "2026-08-25",
       "classification": ""
+    },
+    {
+      "note": "09/20/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB1349&version=20250SB134992CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-20",
+      "classification": ""
     }
   ],
   "documents": [
@@ -784,7 +795,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:42Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-21T14:07:11.235723Z"
   }
 }

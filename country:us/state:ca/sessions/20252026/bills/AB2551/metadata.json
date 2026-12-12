@@ -21,11 +21,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Behavioral health care coverage."
+      "title": "Public postsecondary education: Equity in Higher Education Act: prohibition on violence, harassment, intimidation, and discrimination: student hearings."
     },
     {
       "note": "",
-      "title": "Public postsecondary education: Equity in Higher Education Act: prohibition on violence, harassment, intimidation, and discrimination: student hearings."
+      "title": "Behavioral health care coverage."
     },
     {
       "note": "",
@@ -184,7 +184,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0.)",
+      "description": "Read third time. Passed. Ordered to the Senate. (Ayes 78. Noes 0. Page 5331.)",
       "date": "2026-05-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -396,7 +396,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 22. Noes 12.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 23. Noes 12. Page 6079.).",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -665,6 +665,17 @@
       ],
       "date": "2026-08-30",
       "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB2551&analysisId=406371&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -687,7 +698,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-28T14:56:18Z",
+    "logs_latest_update": "2026-12-12T23:04:30Z",
     "text_extraction_latest_update": "2026-09-28T15:00:53.778418Z"
   }
 }

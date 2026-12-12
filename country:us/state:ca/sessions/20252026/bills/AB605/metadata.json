@@ -24,11 +24,11 @@
     },
     {
       "note": "",
-      "title": "Lower Emissions Cargo Handling Equipment Pilot program."
+      "title": "Lower Emissions Equipment at Seaports and Intermodal Yards Program."
     },
     {
       "note": "",
-      "title": "Lower Emissions Equipment at Seaports and Intermodal Yards Program."
+      "title": "Lower Emissions Cargo Handling Equipment Pilot program."
     }
   ],
   "other_identifiers": [
@@ -479,7 +479,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 29. Noes 11.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 29. Noes 11. Page 6072.).",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -521,7 +521,7 @@
       }
     },
     {
-      "description": "Joint Rule 62(a), file notice suspended.",
+      "description": "Joint Rule 62(a), file notice suspended. (Page 6844.)",
       "date": "2026-08-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -543,7 +543,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 51. Noes 18.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 51. Noes 18. Page 6962.).",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -825,6 +825,17 @@
       ],
       "date": "2026-08-30",
       "classification": "analysis"
+    },
+    {
+      "note": "10/13/26- ASSEMBLY FLOOR ANALYSIS",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260AB605&analysisId=406300&analyzingOffice=ASSEMBLY+FLOOR+ANALYSIS",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-10-13",
+      "classification": "analysis"
     }
   ],
   "citations": [],
@@ -847,7 +858,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-21T13:43:41Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-21T13:52:31.582951Z"
   }
 }

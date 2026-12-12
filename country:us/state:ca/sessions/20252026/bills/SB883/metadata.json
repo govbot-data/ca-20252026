@@ -21,15 +21,15 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Hazardous materials: reactive chemicals: facilities."
-    },
-    {
-      "note": "",
       "title": "Criminal law."
     },
     {
       "note": "",
       "title": "Reactive chemicals: facilities: methyl methacrylate."
+    },
+    {
+      "note": "",
+      "title": "Hazardous materials: reactive chemicals: facilities."
     },
     {
       "note": "",
@@ -439,7 +439,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 63. Noes 13. Page 6979.) Ordered to the Senate.",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -463,7 +463,7 @@
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 38. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 39. Noes 0. Page 6199.) Ordered to engrossing and enrolling.",
       "date": "2026-08-31",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -774,7 +774,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-29T13:53:37Z",
+    "logs_latest_update": "2026-12-12T23:04:27Z",
     "text_extraction_latest_update": "2026-09-29T13:57:03.966183Z"
   }
 }

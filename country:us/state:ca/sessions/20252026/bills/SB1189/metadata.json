@@ -270,16 +270,13 @@
     {
       "description": "Action rescinded whereby bill was read third time, passed, and ordered to the Senate.",
       "date": "2026-07-02",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "passage",
         "reading-1",
         "reading-3"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:55:22Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Ordered to third reading.",

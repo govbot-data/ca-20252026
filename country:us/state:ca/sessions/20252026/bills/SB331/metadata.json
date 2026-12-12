@@ -469,7 +469,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Senate.",
+      "description": "Read third time. Passed. (Ayes 77. Noes 0. Page 6515.) Ordered to the Senate.",
       "date": "2026-08-25",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -511,7 +511,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on HEALTH pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on HEALTH.",
+      "description": "From committee: Be re-referred to Com. on HEALTH pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5823.) Re-referred to Com. on HEALTH.",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -520,9 +520,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on HEALTH pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on HEALTH.",
+          "name": "Health",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Health\"}"
         }
       ],
       "_processing": {
@@ -530,19 +530,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 9. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 9. Noes 0. Page 6046.)",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Health",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Health\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-28T19:30:39Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 6061.) Ordered to engrossing and enrolling.",
       "date": "2026-08-28",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -565,6 +571,30 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-09-05T11:18:52Z"
+      }
+    },
+    {
+      "description": "Approved by the Governor.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:26Z"
+      }
+    },
+    {
+      "description": "Chaptered by Secretary of State. Chapter 966, Statutes of 2026.",
+      "date": "2026-09-30",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "became-law"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T23:04:26Z"
       }
     }
   ],
@@ -742,6 +772,17 @@
       ],
       "date": "2026-08-31",
       "classification": ""
+    },
+    {
+      "note": "09/30/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB331&version=20250SB33191CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-30",
+      "classification": ""
     }
   ],
   "documents": [
@@ -860,14 +901,14 @@
       "classification": "analysis"
     },
     {
-      "note": "08/27/26- Sen. Floor Analyses",
+      "note": "11/24/26- Sen. Floor Analyses",
       "links": [
         {
-          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB331&analysisId=405577&analyzingOffice=Sen.+Floor+Analyses",
+          "url": "https://leginfo.legislature.ca.gov/faces/billAnalysisClient.xhtml?bill_id=202520260SB331&analysisId=406497&analyzingOffice=Sen.+Floor+Analyses",
           "media_type": "application/pdf"
         }
       ],
-      "date": "2026-08-27",
+      "date": "2026-11-24",
       "classification": "analysis"
     }
   ],
@@ -892,7 +933,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-05T11:18:52Z",
+    "logs_latest_update": "2026-12-12T23:04:26Z",
     "text_extraction_latest_update": "2026-09-05T11:46:07.040563Z"
   }
 }

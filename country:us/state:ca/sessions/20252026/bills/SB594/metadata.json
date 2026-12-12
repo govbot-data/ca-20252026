@@ -18,11 +18,11 @@
   "other_titles": [
     {
       "note": "",
-      "title": "Waste discharge permits: landfills."
+      "title": "Short-term rental facilitators: Indian tribes."
     },
     {
       "note": "",
-      "title": "Short-term rental facilitators: Indian tribes."
+      "title": "Waste discharge permits: landfills."
     }
   ],
   "other_identifiers": [
@@ -435,7 +435,7 @@
       }
     },
     {
-      "description": "From committee: Be re-referred to Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on L. GOV.",
+      "description": "From committee: Be re-referred to Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0. Page 5618.) Re-referred to Com. on L. GOV.",
       "date": "2026-08-24",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -444,9 +444,9 @@
       ],
       "related_entities": [
         {
-          "name": "Com. on L. GOV. pursuant to Senate Rule 29.10(d). (Ayes 5. Noes 0.) Re-referred to Com. on L. GOV.",
+          "name": "Local Government",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"Local Government\"}"
         }
       ],
       "_processing": {
@@ -454,19 +454,25 @@
       }
     },
     {
-      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 6. Noes 0.)",
+      "description": "From committee: That the Assembly amendments be concurred in. (Ayes 6. Noes 0. Page 5925.)",
       "date": "2026-08-26",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
+      "related_entities": [
+        {
+          "name": "Local Government",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Local Government\"}"
+        }
+      ],
       "_processing": {
         "log_file_created": "2026-08-27T18:14:00Z"
       }
     },
     {
-      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0.) Ordered to engrossing and enrolling.",
+      "description": "Assembly amendments concurred in. (Ayes 40. Noes 0. Page 5942.) Ordered to engrossing and enrolling.",
       "date": "2026-08-27",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -645,6 +651,17 @@
       ],
       "date": "2026-08-30",
       "classification": ""
+    },
+    {
+      "note": "09/25/26 - Chaptered",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SB594&version=20250SB59490CHP",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-09-25",
+      "classification": ""
     }
   ],
   "documents": [
@@ -755,7 +772,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-26T12:17:13Z",
+    "logs_latest_update": "2026-12-12T23:04:26Z",
     "text_extraction_latest_update": "2026-09-26T12:19:52.099931Z"
   }
 }

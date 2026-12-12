@@ -270,7 +270,7 @@
       }
     },
     {
-      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 1.).",
+      "description": "Read third time. Passed. Ordered to the Assembly. (Ayes 38. Noes 1. Page 5499.).",
       "date": "2026-08-17",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -294,7 +294,7 @@
       }
     },
     {
-      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 76. Noes 1.).",
+      "description": "Senate amendments concurred in. To Engrossing and Enrolling. (Ayes 76. Noes 1. Page 6246.).",
       "date": "2026-08-19",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -542,7 +542,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-09-01T12:35:04Z",
+    "logs_latest_update": "2026-12-12T23:04:29Z",
     "text_extraction_latest_update": "2026-09-01T13:09:30.120108Z"
   }
 }

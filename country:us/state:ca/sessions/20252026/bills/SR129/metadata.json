@@ -59,7 +59,7 @@
       }
     },
     {
-      "description": "Read. Adopted. (Ayes 36. Noes 0.)",
+      "description": "Read. Adopted. (Ayes 36. Noes 0. Page 5359.)",
       "date": "2026-08-13",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -75,14 +75,6 @@
   ],
   "sponsorships": [
     {
-      "name": "Blakespear",
-      "classification": "coauthor",
-      "entity_type": "person",
-      "primary": false,
-      "person_id": "~{\"name\": \"Blakespear\"}",
-      "organization_id": null
-    },
-    {
       "name": "Durazo",
       "classification": "author",
       "entity_type": "person",
@@ -96,6 +88,14 @@
       "entity_type": "person",
       "primary": false,
       "person_id": "~{\"name\": \"Ashby\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blakespear",
+      "classification": "coauthor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Blakespear\"}",
       "organization_id": null
     },
     {
@@ -226,6 +226,17 @@
       ],
       "date": "2026-08-03",
       "classification": ""
+    },
+    {
+      "note": "08/14/26 - Enrolled",
+      "links": [
+        {
+          "url": "https://leginfo.legislature.ca.gov/faces/billPdf.xhtml?bill_id=202520260SR129&version=20250SR12998ENR",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2026-08-14",
+      "classification": ""
     }
   ],
   "documents": [
@@ -259,7 +270,7 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-14T08:21:25Z",
+    "logs_latest_update": "2026-12-12T23:04:31Z",
     "text_extraction_latest_update": "2026-08-14T09:57:28.637487Z"
   }
 }
