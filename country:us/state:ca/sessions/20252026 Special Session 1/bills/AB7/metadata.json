@@ -179,6 +179,11 @@
     "division_id": "ocd-division/country:us/state:ca"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-15T21:11:09Z"
+    "logs_latest_update": "2026-12-15T21:11:09Z",
+    "text_extraction_unavailable": {
+      "reason": "download_failed",
+      "checked_at": "2026-12-15T21:20:33.277379Z",
+      "from_logs_update": "2026-12-15T21:11:09Z"
+    }
   }
 }
