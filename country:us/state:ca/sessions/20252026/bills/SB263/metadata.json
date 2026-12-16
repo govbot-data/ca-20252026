@@ -800,6 +800,7 @@
   },
   "_processing": {
     "logs_latest_update": "2026-07-21T18:55:37Z",
-    "text_extraction_latest_update": "2026-07-21T19:03:24.598943Z"
+    "text_extraction_latest_update": "2026-12-16T11:03:59.319026Z",
+    "text_extraction_from_logs_update": "2026-07-21T18:55:37Z"
   }
 }
